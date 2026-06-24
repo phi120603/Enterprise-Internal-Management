@@ -1,0 +1,53 @@
+.divider {
+  background: var(--ui-border);
+  flex-shrink: 0;
+}
+
+/* orientation */
+/* .horizontal {}
+
+.vertical {} */
+
+/* thickness */
+.sm.horizontal {
+  height: 1px;
+}
+
+.md.horizontal {
+  height: 2px;
+}
+
+.lg.horizontal {
+  height: 4px;
+}
+
+.sm.vertical {
+  width: 1px;
+}
+
+.md.vertical {
+  width: 2px;
+}
+
+.lg.vertical {
+  width: 4px;
+}
+
+/* sizing behavior */
+
+.full.horizontal {
+  width: 100%;
+}
+
+.full.vertical {
+  height: 100%;
+}
+
+/* fixed means parent defines the dimension */
+.fixed.horizontal {
+  width: auto;
+}
+
+.fixed.vertical {
+  height: auto;
+}

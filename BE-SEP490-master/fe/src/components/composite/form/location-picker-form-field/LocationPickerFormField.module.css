@@ -1,0 +1,34 @@
+.inputWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input {
+  padding-right: 3rem; /* space for pin button */
+}
+
+.pinButton {
+  position: absolute;
+  /* align to the input row, not the entire wrapper (which includes char counter) */
+  top: 0;
+  right: 0.5rem;
+  bottom: auto;
+
+  /* match the base input height */
+  height: var(--layout-control-height-base);
+  aspect-ratio: 1 / 1;
+
+  border-radius: 50%;
+  padding: 0;
+  min-height: 0;
+  line-height: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pinIcon {
+  width: 80%;
+  height: 80%;
+}

@@ -1,0 +1,18 @@
+@import "@/styles/page-layouts.css";
+
+.pageContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.form {
+  display: grid;
+  gap: var(--space-md);
+  max-width: 56rem;
+}
+
+.submitRow {
+  display: flex;
+  justify-content: flex-end;
+}

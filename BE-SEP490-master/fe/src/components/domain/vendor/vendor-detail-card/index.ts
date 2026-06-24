@@ -1,0 +1,1 @@
+export { VendorDetailCard } from "./VendorDetailCard";

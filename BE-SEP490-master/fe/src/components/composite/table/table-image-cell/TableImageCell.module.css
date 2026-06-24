@@ -1,0 +1,5 @@
+.imageCell {
+  padding: var(--space-md);
+  width: 60px;
+  overflow: hidden;
+}

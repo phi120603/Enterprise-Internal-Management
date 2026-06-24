@@ -1,0 +1,42 @@
+@import "@/styles/page-layouts.css";
+
+.outboundNoteForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+.itemsSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.hardGrnSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.loadingNotice {
+  margin: 0;
+}
+
+.submitSection {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.confirmContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.confirmActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}

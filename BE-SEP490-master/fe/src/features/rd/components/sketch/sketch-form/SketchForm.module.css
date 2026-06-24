@@ -1,0 +1,20 @@
+@import "@/styles/page-layouts.css";
+
+.imageSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: stretch;
+  height: 100%;
+}
+
+.imageCard {
+  display: flex;
+  flex-direction: column;
+}
+
+.imageActions {
+  margin-top: var(--space-sm);
+  display: flex;
+  justify-content: center;
+}

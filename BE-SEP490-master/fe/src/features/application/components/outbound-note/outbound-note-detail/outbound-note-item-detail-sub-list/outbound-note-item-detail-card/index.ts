@@ -1,0 +1,1 @@
+export { OutboundNoteItemDetailCard } from "./OutboundNoteItemDetailCard";

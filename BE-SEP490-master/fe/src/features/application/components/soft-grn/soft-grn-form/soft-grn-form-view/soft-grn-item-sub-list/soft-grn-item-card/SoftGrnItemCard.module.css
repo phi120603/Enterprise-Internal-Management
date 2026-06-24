@@ -1,0 +1,23 @@
+.actionWrapper {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.cardActions {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.hasError {
+  color: var(--ui-danger);
+}
+
+.errorText {
+  color: var(--ui-danger);
+  text-align: right;
+}
+
+.removeButton {
+  color: var(--ui-text-on-danger);
+}

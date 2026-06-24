@@ -1,0 +1,25 @@
+.card {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.title {
+  font-weight: var(--font-weight-semibold);
+  font-size: var(--font-size-lg);
+}
+
+.buttonIcon {
+  width: var(--layout-button-icon-size);
+  height: var(--layout-button-icon-size);
+  fill: var(--ui-button-icon);
+  flex-shrink: 0;
+  vertical-align: middle;
+  margin-inline-end: var(--space-sm);
+}

@@ -1,0 +1,7 @@
+@import "@/styles/page-layouts.css";
+
+.submitSection {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: var(--space-md);
+}

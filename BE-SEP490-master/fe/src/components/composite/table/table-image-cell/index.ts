@@ -1,0 +1,1 @@
+export { TableImageCell } from "./TableImageCell";

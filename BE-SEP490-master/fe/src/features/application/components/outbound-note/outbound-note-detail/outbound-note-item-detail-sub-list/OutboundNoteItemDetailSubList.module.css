@@ -1,0 +1,25 @@
+.container {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.sectionTitle {
+  margin-bottom: var(--space-2xs);
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.actionsLeft {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.actionsRight {
+  display: flex;
+  gap: 0.5rem;
+}

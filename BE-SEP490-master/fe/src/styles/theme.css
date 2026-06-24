@@ -1,0 +1,595 @@
+:root {
+  /* Gradient */
+  --primary-gradient-vertical: linear-gradient(
+    180deg,
+    var(--color-blue-500) 0%,
+    var(--color-blue-600) 40%,
+    var(--color-blue-800) 75%,
+    var(--color-blue-900) 100%
+  );
+
+  --primary-gradient-horizontal: linear-gradient(
+    90deg,
+    var(--color-blue-500) 0%,
+    var(--color-blue-600) 40%,
+    var(--color-blue-800) 75%,
+    var(--color-blue-900) 100%
+  );
+
+  --secondary-gradient-vertical: linear-gradient(
+    180deg,
+    var(--color-gray-50) 0%,
+    var(--color-gray-100) 45%,
+    var(--color-gray-300) 100%
+  );
+
+  --secondary-gradient-horizontal: linear-gradient(
+    90deg,
+    var(--color-gray-50) 0%,
+    var(--color-gray-100) 45%,
+    var(--color-gray-300) 100%
+  );
+
+  /* Loading */
+  --ui-loading-spinner-color: var(--ui-primary);
+
+  /* Checkbox */
+  --ui-checkbox-bg: var(--ui-surface);
+  --ui-checkbox-border: var(--ui-border);
+  --ui-checkbox-border-hover: var(--ui-border-strong);
+  --ui-checkbox-mark: var(--ui-text-on-primary);
+  --ui-checkbox-label: var(--ui-text);
+
+  --ui-checkbox-primary-checked-bg: var(--ui-primary);
+  --ui-checkbox-primary-checked-border: var(--ui-primary);
+  --ui-checkbox-success-checked-bg: var(--ui-success);
+  --ui-checkbox-success-checked-border: var(--ui-success);
+  --ui-checkbox-danger-checked-bg: var(--ui-danger);
+  --ui-checkbox-danger-checked-border: var(--ui-danger);
+
+  /* Z-Index Scale */
+  --z-base: 1;
+  --z-navbar: 100;
+  --z-dropdown: 200;
+  --z-overlay: 900;
+  --z-loading-spinner: 950;
+  --z-loading-bar: 951;
+  --z-modal: 1000;
+  --z-modal-dropdown: 1050;
+  --z-toast: 1100;
+
+  /* Elevation */
+  --ui-shadow-xs: 4px rgba(0, 0, 0, 0.05);
+  --ui-shadow-sm: 4px rgba(0, 0, 0, 0.08);
+  --ui-shadow-md: 4px rgba(0, 0, 0, 0.12);
+  --ui-shadow-lg: 4px rgba(0, 0, 0, 0.18);
+  --ui-shadow-xl: 8px rgba(0, 0, 0, 0.28);
+  --ui-shadow-2xl: 8px rgba(0, 0, 0, 0.4);
+  --ui-shadow-3xl: 8px rgba(0, 0, 0, 0.5);
+  --ui-shadow-4xl: 8px rgba(0, 0, 0, 0.7);
+
+  /* Brand (Primary) */
+  --ui-primary: var(--color-blue-600);
+  --ui-primary-hover: var(--color-blue-400);
+  --ui-primary-soft: var(--color-blue-100);
+  --ui-text-on-primary: var(--color-white);
+
+  /* Status */
+  --ui-success: var(--color-green-600);
+  --ui-success-hover: var(--color-green-700);
+  --ui-success-soft: var(--color-green-50);
+  --ui-text-on-success: var(--color-white);
+
+  --ui-danger: var(--color-red-600);
+  --ui-danger-hover: var(--color-red-700);
+  --ui-danger-soft: var(--color-red-50);
+  --ui-text-on-danger: var(--color-white);
+
+  --ui-warning: var(--color-yellow-600);
+  --ui-warning-hover: var(--color-yellow-700);
+  --ui-warning-soft: var(--color-yellow-50);
+  --ui-text-on-warning: var(--color-black);
+
+  /* System status badge */
+  --ui-status-badge-border: color-mix(
+    in srgb,
+    var(--ui-primary) 20%,
+    transparent
+  );
+  --ui-status-badge-bg: color-mix(in srgb, var(--ui-primary) 8%, transparent);
+  --ui-status-badge-text: var(--ui-primary);
+
+  /* Color badge */
+  --ui-color-badge-blue-bg: #8fb7ff;
+  --ui-color-badge-green-bg: #8ad7a3;
+  --ui-color-badge-teal-bg: #83d5d3;
+  --ui-color-badge-purple-bg: #b7a7f2;
+  --ui-color-badge-red-bg: #f2a1a1;
+  --ui-color-badge-yellow-bg: #f3d76f;
+  --ui-color-badge-orange-bg: #f3bc86;
+  --ui-color-badge-magenta-bg: #e7a1d2;
+  --ui-color-badge-lime-bg: #c5e27d;
+  --ui-color-badge-grey-bg: #b5c0d2;
+
+  /* Surfaces */
+  /* Page background */
+  --ui-bg: var(--color-blue-50);
+
+  /* Main content surface (cards) */
+  --ui-surface: var(--color-white);
+
+  /* Subtle sections inside cards */
+  --ui-surface-soft: var(--color-gray-100);
+  --ui-surface-muted: var(--color-gray-300);
+
+  --ui-surface-hover: var(--color-gray-300);
+  --ui-surface-active: var(--color-gray-200);
+
+  /* Text */
+  --ui-text: var(--color-gray-900);
+  --ui-text-secondary: var(--color-gray-700);
+  --ui-text-muted: var(--color-gray-500);
+  --ui-heading: var(--color-gray-900);
+
+  /* Rich text semantics */
+  --ui-text-strong-weight: var(--font-weight-bold);
+  --ui-text-em-style: var(--font-style-italic);
+  --ui-list-marker: var(--ui-text-secondary);
+
+  /* Rich textarea */
+  --ui-rich-textarea-bg: var(--ui-surface);
+  --ui-rich-textarea-text: var(--ui-text);
+  --ui-rich-textarea-border: var(--ui-border);
+  --ui-rich-textarea-border-hover: var(--ui-border-strong);
+  --ui-rich-textarea-focus: var(--ui-focus-ring);
+  --ui-rich-textarea-focus-ring: color-mix(
+    in srgb,
+    var(--ui-rich-textarea-focus) 20%,
+    transparent
+  );
+  --ui-rich-textarea-placeholder: var(--ui-text-muted);
+
+  --ui-rich-toolbar-bg: var(--ui-surface-soft);
+  --ui-rich-toolbar-border: var(--ui-border);
+  --ui-rich-toolbar-button-bg: transparent;
+  --ui-rich-toolbar-button-icon: var(--color-black);
+  --ui-rich-toolbar-button-text: var(--ui-text-secondary);
+  --ui-rich-toolbar-button-hover-bg: var(--ui-surface-hover);
+  --ui-rich-toolbar-button-active-bg: var(--ui-primary-soft);
+  --ui-rich-toolbar-button-active-text: var(--ui-primary);
+
+  --ui-rich-counter: var(--ui-text-muted);
+  --ui-rich-counter-danger: var(--ui-danger);
+
+  /* Links (less aggressive blue) */
+  --ui-link: var(--color-blue-600);
+  --ui-link-hover: var(--color-blue-700);
+  --ui-link-active: var(--color-blue-700);
+  --ui-link-visited: var(--color-blue-500);
+  --ui-link-focus-ring: var(--color-blue-600);
+
+  /* Borders */
+  --ui-border: var(--color-gray-300);
+  --ui-border-strong: var(--color-gray-300);
+
+  /* Focus */
+  --ui-focus-ring: var(--color-blue-600);
+
+  /* Input */
+  --ui-input-bg: var(--color-blue-100);
+  --ui-input-secondary-bg: var(--ui-surface-soft);
+  --ui-input-text: var(--ui-text);
+  --ui-input-border: var(--ui-border);
+  --ui-input-shadow: 6px 3px var(--ui-shadow-2xl);
+
+  --ui-input-hover-shadow: 6px 3px var(--ui-shadow-2xl);
+  --ui-input-secondary-hover-border: 0 0 0 1px var(--ui-primary-soft);
+  --ui-input-secondary-error-border: 0 0 0 1px var(--ui-danger);
+
+  /* SelectField */
+  --ui-select-icon: var(--color-white);
+  --ui-select-icon-hover: var(--color-gray-500);
+  --ui-select-icon-active: var(--color-gray-400);
+
+  /* Colors */
+  --ui-select-bg: var(--ui-input-bg);
+  --ui-select-text: var(--ui-input-text);
+  --ui-select-border: var(--ui-input-border);
+
+  --ui-select-border-hover: var(--ui-border-strong);
+
+  /* Focus */
+  --ui-select-focus: var(--ui-focus-ring);
+  --ui-select-focus-ring: color-mix(
+    in srgb,
+    var(--ui-select-focus) 20%,
+    transparent
+  );
+
+  /* Dropdown */
+  --ui-select-menu-bg: var(--ui-surface);
+
+  /* Options */
+  --ui-select-option-hover: var(--ui-surface-hover);
+  --ui-select-option-focus: var(--ui-surface-muted);
+
+  --ui-select-option-selected-bg: var(--primary-gradient-horizontal);
+  --ui-select-option-selected-text: var(--ui-text-on-primary);
+
+  --ui-select-option-shadow: 6px 4px rgba(0, 0, 0, 0.25);
+
+  /* Tags (multi select) */
+  --ui-select-tag-bg: var(--ui-surface-muted);
+  --ui-select-tag-text: var(--ui-text);
+  --ui-select-tag-remove-hover: var(--color-red-500);
+
+  /* Bottom action */
+  --ui-select-bottom-action-bg: var(--ui-surface);
+  --ui-select-bottom-action-hover: var(--ui-surface-hover);
+
+  /* Button */
+  --ui-button-shadow: 6px 4px rgba(0, 0, 0, 0.25);
+
+  /* Overlay */
+  --ui-overlay: rgba(0, 0, 0, 0.5);
+
+  /* Table */
+  --ui-table-header-bg: var(--primary-gradient-horizontal);
+  --ui-table-header-text: var(--color-white);
+
+  --ui-table-row-alt: transparent;
+  --ui-table-row-even: var(--color-blue-vivid-100);
+
+  --ui-table-cell-wrapper-padding: 6px 12px;
+
+  /* Card list actions */
+  --ui-card-action-gap: 6px;
+
+  /* Sidebar */
+  --ui-sidebar-bg: var(--primary-gradient-vertical);
+  --ui-sidebar-text: var(--color-white);
+  --ui-sidebar-hover: var(--secondary-gradient-horizontal);
+
+  --ui-sidebar-active-bg: var(--secondary-gradient-horizontal);
+  --ui-sidebar-active-text: var(--color-blue-vivid-400);
+
+  --ui-sidebar-icon: var(--color-white);
+  --ui-sidebar-icon-active: var(--color-blue-vivid-400);
+  --ui-sidebar-close-icon: var(--color-white);
+
+  /* Navbar */
+  --ui-shadow-navbar: 0 4px var(--ui-shadow-3xl);
+
+  /* Notification Dropdown */
+  --ui-notification-bg: var(--ui-surface);
+  --ui-notification-shadow: 0 4px var(--ui-shadow-md);
+  --ui-notification-radius: var(--radius-lg);
+  --ui-notification-header-text: var(--ui-heading);
+  --ui-notification-item-hover: var(--ui-surface-hover);
+  --ui-notification-border: var(--ui-border);
+
+  /* Icons */
+  --ui-icon-default: var(--color-blue-600);
+  --ui-theme-icon: var(--color-black);
+  --ui-profile-action-icon: var(--color-black);
+  --ui-show-hide-password-icon: var(--color-blue-600);
+  --ui-button-icon: var(--color-white);
+  --ui-upload-image-icon: var(--ui-link);
+  --ui-image-input-switch-action: var(--ui-link);
+  --ui-close-modal-icon: var(--color-gray-500);
+  --ui-sort-handle-icon: var(--ui-icon-default);
+  --ui-sort-handle-icon-disabled: var(--color-gray-400);
+  --ui-carousel-arrow-icon: var(--color-blue-600);
+
+  /* Card carousel */
+  --ui-card-carousel-bg: var(--ui-bg);
+
+  /* Page title */
+  --ui-navigate-back: var(--color-gray-500);
+  --ui-navigate-back-hover: var(--color-gray-400);
+
+  /* Pagination */
+  --ui-pagination-text: var(--ui-primary);
+
+  /* Card */
+  --ui-card-bg: var(--ui-surface);
+
+  --ui-card-shadow: var(--ui-shadow-sm);
+  --ui-card-shadow-hover: 0 4px var(--ui-shadow-md);
+
+  --ui-card-radius: var(--radius-lg);
+  --ui-card-padding: var(--space-md);
+  --ui-card-title-spacing: var(--space-sm);
+
+  /* Accordion */
+  --ui-accordion-shadow: 10px 4px var(--ui-shadow-2xl);
+  --ui-accordion-shadow-hover: 0 4px var(--ui-shadow-md);
+  --ui-accordion-trigger-bg: var(--primary-gradient-horizontal);
+  --ui-accordion-trigger-color: var(--ui-text-on-primary);
+  --ui-accordion-trigger-opacity-hover: 0.9;
+  --ui-accordion-trigger-opacity-active: 0.85;
+  --ui-accordion-content-bg: var(--ui-surface-soft);
+  --ui-accordion-content-color: var(--ui-text-secondary);
+  --ui-accordion-arrow-icon: var(--ui-text-on-primary);
+
+  /* Filter & Sort */
+  --ui-filter-item-row-hover-bg: var(--color-gray-200);
+  --ui-sort-item-row-hover-bg: var(--color-gray-200);
+  --ui-sort-handle-hover-bg: var(--color-gray-400);
+
+  /* Calendar */
+  --ui-calendar-bg: var(--ui-surface);
+  --ui-calendar-text: var(--ui-text);
+  --ui-calendar-muted-text: var(--ui-text-muted);
+  --ui-calendar-hover-bg: var(--ui-primary-hover);
+
+  --ui-calendar-nav-color: var(--ui-primary);
+  --ui-calendar-nav-hover-color: var(--ui-primary-hover);
+
+  --ui-calendar-selected-bg: var(--ui-primary);
+  --ui-calendar-selected-text: var(--ui-text-on-primary);
+
+  --ui-calendar-today-bg: var(--ui-primary-soft);
+
+  --ui-calendar-disabled-opacity: 0.4;
+
+  /* Draggable */
+  --ui-drag-handle-color: var(--ui-text-muted);
+  --ui-drag-handle-hover: var(--ui-text-secondary);
+
+  --ui-dragging-opacity: 0.4;
+}
+
+/* Dark Theme Override */
+[data-theme="dark"] {
+  /* Gradient */
+  --primary-gradient-vertical: linear-gradient(
+    180deg,
+    var(--color-blue-800) 0%,
+    var(--color-blue-900) 60%,
+    #0c244a 100%
+  );
+
+  --primary-gradient-horizontal: linear-gradient(
+    90deg,
+    var(--color-blue-800) 0%,
+    var(--color-blue-900) 60%,
+    #0c244a 100%
+  );
+
+  --secondary-gradient-vertical: linear-gradient(
+    180deg,
+    var(--color-gray-700) 0%,
+    var(--color-gray-800) 45%,
+    var(--color-gray-900) 100%
+  );
+
+  --secondary-gradient-horizontal: linear-gradient(
+    90deg,
+    var(--color-gray-700) 0%,
+    var(--color-gray-800) 45%,
+    var(--color-gray-900) 100%
+  );
+
+  /* Brand */
+  --ui-primary: var(--color-blue-900);
+  --ui-primary-hover: var(--color-blue-800);
+  --ui-primary-soft: var(--color-blue-700);
+  --ui-text-on-primary: var(--color-white);
+
+  /* Status */
+  --ui-success: var(--color-green-600);
+  --ui-success-hover: var(--color-green-700);
+  --ui-success-soft: var(--color-green-50);
+  --ui-text-on-success: var(--color-white);
+
+  --ui-danger: var(--color-red-500);
+  --ui-danger-hover: var(--color-red-700);
+  --ui-danger-soft: var(--color-red-50);
+  --ui-text-on-danger: var(--color-white);
+
+  --ui-warning: var(--color-yellow-600);
+  --ui-warning-hover: var(--color-yellow-700);
+  --ui-warning-soft: var(--color-yellow-50);
+  --ui-text-on-warning: var(--color-black);
+
+  /* System status badge */
+  --ui-status-badge-border: color-mix(
+    in srgb,
+    var(--ui-primary-soft) 60%,
+    transparent
+  );
+  --ui-status-badge-bg: color-mix(
+    in srgb,
+    var(--ui-primary-soft) 42%,
+    transparent
+  );
+  --ui-status-badge-text: var(--ui-text-on-primary);
+
+  /* Color badge */
+  --ui-color-badge-blue-bg: #315da8;
+  --ui-color-badge-green-bg: #2e7a49;
+  --ui-color-badge-teal-bg: #2c7a79;
+  --ui-color-badge-purple-bg: #5f55a0;
+  --ui-color-badge-red-bg: #8d3d45;
+  --ui-color-badge-yellow-bg: #8b6a16;
+  --ui-color-badge-orange-bg: #8a5525;
+  --ui-color-badge-magenta-bg: #7b3c65;
+  --ui-color-badge-lime-bg: #5f7f2b;
+  --ui-color-badge-grey-bg: #556277;
+
+  /* Surfaces */
+  --ui-bg: var(--color-gray-900);
+  --ui-surface: var(--color-gray-800);
+  --ui-surface-soft: var(--color-gray-700);
+  --ui-surface-muted: var(--color-gray-600);
+
+  --ui-surface-hover: var(--color-gray-700);
+  --ui-surface-active: var(--color-gray-600);
+
+  /* Input */
+  --ui-input-bg: var(--color-gray-700);
+  --ui-input-secondary-bg: var(--ui-surface);
+
+  /* Text */
+  --ui-text: var(--color-gray-100);
+  --ui-text-secondary: var(--color-gray-300);
+  --ui-text-muted: var(--color-gray-400);
+  --ui-heading: var(--color-gray-100);
+
+  /* Loading */
+  --ui-loading-spinner-color: var(--ui-primary-soft);
+
+  /* Rich text semantics */
+  --ui-list-marker: var(--ui-text-secondary);
+
+  /* Rich textarea */
+  --ui-rich-textarea-bg: var(--ui-surface);
+  --ui-rich-textarea-text: var(--ui-text);
+  --ui-rich-textarea-border: var(--ui-border);
+  --ui-rich-textarea-border-hover: var(--ui-border-strong);
+  --ui-rich-textarea-focus: var(--ui-focus-ring);
+  --ui-rich-textarea-focus-ring: color-mix(
+    in srgb,
+    var(--ui-rich-textarea-focus) 20%,
+    transparent
+  );
+  --ui-rich-textarea-placeholder: var(--ui-text-muted);
+
+  --ui-rich-toolbar-bg: var(--ui-surface-soft);
+  --ui-rich-toolbar-border: var(--ui-border);
+  --ui-rich-toolbar-button-bg: transparent;
+  --ui-rich-toolbar-button-text: var(--ui-text-secondary);
+  --ui-rich-toolbar-button-icon: var(--color-white);
+  --ui-rich-toolbar-button-hover-bg: var(--color-gray-500);
+  --ui-rich-toolbar-button-active-bg: var(--ui-primary-soft);
+  --ui-rich-toolbar-button-active-text: var(--ui-text-on-primary);
+
+  --ui-rich-counter: var(--ui-text-muted);
+  --ui-rich-counter-danger: var(--ui-danger);
+
+  /* Borders */
+  --ui-border: var(--color-gray-700);
+  --ui-border-strong: var(--color-gray-600);
+
+  /* Focus */
+  --ui-focus-ring: var(--color-blue-500);
+
+  /* Overlay */
+  --ui-overlay: rgba(0, 0, 0, 0.7);
+
+  /* Elevation */
+  --ui-shadow-xs: 4px rgba(0, 0, 0, 0.2);
+  --ui-shadow-sm: 4px rgba(0, 0, 0, 0.25);
+  --ui-shadow-md: 4px rgba(0, 0, 0, 0.35);
+  --ui-shadow-lg: 4px rgba(0, 0, 0, 0.45);
+  --ui-shadow-xl: 8px rgba(0, 0, 0, 0.55);
+  --ui-shadow-2xl: 8px rgba(0, 0, 0, 0.65);
+
+  /* Select Field */
+  --ui-select-bg: var(--color-gray-800);
+  --ui-select-border: var(--color-gray-700);
+  --ui-select-border-hover: var(--color-gray-600);
+
+  --ui-select-menu-bg: var(--color-gray-800);
+
+  --ui-select-option-hover: var(--color-gray-700);
+  --ui-select-option-focus: var(--color-gray-700);
+
+  --ui-select-option-selected-bg: var(--primary-gradient-horizontal);
+  --ui-select-option-selected-text: var(--ui-text-on-primary);
+
+  --ui-select-tag-bg: var(--ui-surface-soft);
+  --ui-select-tag-remove-hover: var(--color-red-600);
+
+  --ui-select-bottom-action-bg: var(--color-gray-800);
+  --ui-select-bottom-action-hover: var(--color-gray-700);
+
+  --ui-select-icon: var(--color-white);
+  --ui-select-icon-hover: var(--color-gray-500);
+  --ui-select-icon-active: var(--color-gray-400);
+
+  /* Table */
+  --ui-table-header-bg: var(--primary-gradient-horizontal);
+  --ui-table-header-text: var(--color-white);
+
+  --ui-table-row-alt: var(--color-gray-700);
+  --ui-table-row-even: var(--color-gray-600);
+
+  /* Sidebar */
+  --ui-sidebar-bg: var(--primary-gradient-vertical);
+
+  --ui-sidebar-text: var(--color-gray-100);
+  --ui-sidebar-hover: var(--secondary-gradient-horizontal);
+
+  --ui-sidebar-active-bg: var(--secondary-gradient-horizontal);
+  --ui-sidebar-active-text: var(--color-blue-vivid-200);
+
+  --ui-sidebar-icon: var(--color-gray-200);
+  --ui-sidebar-icon-active: var(--color-blue-vivid-200);
+  --ui-sidebar-close-icon: var(--color-gray-200);
+
+  /* Navbar */
+  --ui-shadow-navbar: 0 4px var(--ui-shadow-3xl);
+
+  /* Icons */
+  --ui-icon-default: var(--color-white);
+  --ui-theme-icon: var(--color-yellow-500);
+  --ui-profile-action-icon: var(--color-white);
+  --ui-show-hide-password-icon: var(--color-blue-600);
+  --ui-button-icon: var(--color-white);
+  --ui-upload-image-icon: var(--ui-link);
+  --ui-image-input-switch-action: var(--color-white);
+  --ui-close-modal-icon: var(--color-white);
+  --ui-sort-handle-icon: var(--color-white);
+  --ui-sort-handle-icon-disabled: var(--color-gray-400);
+  --ui-carousel-arrow-icon: var(--color-white);
+
+  /* Card carousel */
+  --ui-card-carousel-bg: var(--ui-bg);
+
+  /* Page title */
+  --ui-navigate-back: var(--color-gray-200);
+  --ui-navigate-back-hover: var(--color-gray-400);
+
+  /* Pagination */
+  --ui-pagination-text: var(--color-white);
+
+  /* Card (Dark) */
+  --ui-card-bg: var(--ui-surface);
+
+  --ui-card-shadow: var(--ui-shadow-sm);
+  --ui-card-shadow-hover: 0 4px var(--ui-shadow-md);
+
+  /* Accordion (Dark) */
+  --ui-accordion-shadow: 10px 4px var(--ui-shadow-2xl);
+  --ui-accordion-shadow-hover: 0 4px var(--ui-shadow-md);
+  --ui-accordion-trigger-bg: var(--primary-gradient-horizontal);
+  --ui-accordion-trigger-color: var(--ui-text-on-primary);
+  --ui-accordion-trigger-opacity-hover: 0.9;
+  --ui-accordion-trigger-opacity-active: 0.85;
+  --ui-accordion-content-bg: var(--ui-surface-soft);
+  --ui-accordion-content-color: var(--ui-text-secondary);
+  --ui-accordion-arrow-icon: var(--ui-text-on-primary);
+
+  /* Filter & Sort */
+  --ui-filter-item-row-hover-bg: var(--color-gray-600);
+  --ui-sort-item-row-hover-bg: var(--color-gray-600);
+  --ui-sort-handle-hover-bg: var(--color-gray-400);
+
+  /* Calendar */
+  --ui-calendar-bg: var(--ui-surface);
+  --ui-calendar-text: var(--ui-text);
+  --ui-calendar-muted-text: var(--ui-text-muted);
+  --ui-calendar-hover-bg: var(--ui-primary-hover);
+
+  --ui-calendar-nav-color: var(--ui-text);
+  --ui-calendar-nav-hover-color: var(--ui-text-muted);
+
+  --ui-calendar-selected-bg: var(--ui-primary);
+  --ui-calendar-selected-text: var(--ui-text-on-primary);
+
+  --ui-calendar-today-bg: var(--ui-primary-soft);
+
+  --ui-calendar-disabled-opacity: 0.35;
+}

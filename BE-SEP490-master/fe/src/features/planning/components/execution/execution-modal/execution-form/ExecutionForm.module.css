@@ -1,0 +1,13 @@
+.form {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.sectionDivider {
+  grid-column: 1 / -1;
+}
+
+.submitSection {
+  display: flex;
+  justify-content: flex-end;
+}

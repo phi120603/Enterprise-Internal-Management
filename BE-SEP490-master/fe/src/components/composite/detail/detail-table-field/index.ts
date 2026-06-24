@@ -1,0 +1,1 @@
+export { DetailTableField } from "./DetailTableField";

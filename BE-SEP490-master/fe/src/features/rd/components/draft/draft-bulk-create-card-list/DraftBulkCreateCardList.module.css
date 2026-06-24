@@ -1,0 +1,41 @@
+.fabricPreviewList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  width: 100%;
+}
+
+.fabricPreviewItem {
+  background: var(--ui-surface-soft);
+  border: 1px solid var(--ui-border);
+  border-radius: var(--layout-sub-list-preview-item-radius);
+  padding: var(--layout-sub-list-preview-item-padding);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  align-items: flex-start;
+}
+
+.fabricPreviewField {
+  display: flex;
+  gap: var(--space-xs);
+  align-self: stretch;
+}
+
+.cardActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-card-action-gap);
+  align-items: flex-end;
+}
+
+.actionButtons {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.modalForm {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}

@@ -1,0 +1,1 @@
+export { PermMatrix } from "./PermMatrix";

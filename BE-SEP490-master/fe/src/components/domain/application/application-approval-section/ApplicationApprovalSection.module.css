@@ -1,0 +1,7 @@
+.section {
+  min-width: 0;
+}
+
+.section > * + * {
+  margin-top: var(--space-lg);
+}

@@ -1,0 +1,1 @@
+export { CreateOutboundNotePage } from "./CreateOutboundNotePage";

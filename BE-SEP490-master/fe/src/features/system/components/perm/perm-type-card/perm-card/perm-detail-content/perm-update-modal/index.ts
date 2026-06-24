@@ -1,0 +1,1 @@
+export { PermUpdateModal } from "./PermUpdateModal";

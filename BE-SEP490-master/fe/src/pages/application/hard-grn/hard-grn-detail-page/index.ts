@@ -1,0 +1,3 @@
+export { HardGrnDetailPage } from "./HardGrnDetailPage";
+
+

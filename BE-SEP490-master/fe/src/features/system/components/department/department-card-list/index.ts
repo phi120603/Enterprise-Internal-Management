@@ -1,0 +1,1 @@
+export { DepartmentCardList } from "./DepartmentCardList";

@@ -1,0 +1,74 @@
+.root {
+  display: grid;
+  grid-template-areas: "stack";
+
+  height: 100%;
+}
+
+.toggleArea {
+  grid-area: stack;
+  justify-self: end;
+  align-self: start;
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.toggleButton {
+  --layout-button-height-md: var(--layout-auth-theme-icon-size);
+  padding: 0;
+}
+
+.themeToggleIcon {
+  width: var(--layout-auth-theme-icon-size);
+  height: var(--layout-auth-theme-icon-size);
+}
+
+.loginArea {
+  grid-area: stack;
+  justify-self: center;
+  align-self: start;
+  margin-top: var(--layout-login-area-margin);
+
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2xl);
+}
+
+.logo {
+  height: var(--layout-auth-logo-height);
+  max-width: var(--layout-auth-logo-max-width);
+}
+
+@media (--below-sm) {
+  .loginArea {
+    justify-self: stretch;
+  }
+}
+
+@media (--below-h-sm) {
+  .root {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .toggleArea {
+    /* reset stack positioning */
+    justify-self: unset;
+    align-self: unset;
+    justify-content: flex-end;
+    flex-shrink: 0;
+  }
+
+  .loginArea {
+    /* reset stack positioning and margin — parent flow handles spacing */
+    grid-area: unset;
+    justify-self: unset;
+    align-self: unset;
+    margin-top: 0;
+    padding: var(--space-sm) var(--space-md);
+  }
+
+  .logo {
+    display: none;
+  }
+}

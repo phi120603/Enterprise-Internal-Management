@@ -1,0 +1,1 @@
+export { UpdateDepartmentPage } from "./UpdateDepartmentPage";

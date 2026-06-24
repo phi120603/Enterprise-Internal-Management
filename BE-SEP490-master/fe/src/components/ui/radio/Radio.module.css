@@ -1,0 +1,75 @@
+.wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  user-select: none;
+  position: relative;
+}
+
+.input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.custom {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 2px solid var(--ui-border);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.custom::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  transform: scale(0);
+  transition: transform var(--transition-fast);
+}
+
+.input:checked + .custom::after {
+  transform: scale(1);
+}
+
+.input:focus-visible + .custom {
+  outline: 2px solid var(--ui-focus);
+  outline-offset: 2px;
+}
+
+.input:disabled + .custom {
+  opacity: 0.5;
+}
+
+.input:disabled ~ * {
+  cursor: not-allowed;
+}
+
+.input:disabled + .custom,
+.input:disabled ~ * {
+  pointer-events: none;
+}
+
+/* Variants */
+.variant_primary {
+  color: var(--ui-primary);
+  border-color: var(--ui-primary);
+}
+
+.variant_success {
+  color: var(--ui-success);
+  border-color: var(--ui-success);
+}
+
+.variant_danger {
+  color: var(--ui-danger);
+  border-color: var(--ui-danger);
+}

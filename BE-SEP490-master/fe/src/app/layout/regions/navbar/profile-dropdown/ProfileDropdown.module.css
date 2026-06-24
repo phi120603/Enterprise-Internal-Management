@@ -1,0 +1,62 @@
+.wrapper {
+  position: relative;
+  display: flex;
+}
+
+.content {
+  position: absolute;
+  top: calc(100% + var(--layout-profile-dropdown-offset));
+  right: 0;
+
+  min-width: var(--layout-profile-dropdown-min-width);
+  max-width: var(--layout-profile-dropdown-max-width);
+  padding: var(--space-md);
+
+  background: var(--ui-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px var(--ui-shadow-md);
+  z-index: var(--z-dropdown);
+
+  display: grid;
+  gap: var(--space-md);
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.headerAvatar {
+  width: var(--layout-profile-avatar-header-size);
+  height: var(--layout-profile-avatar-header-size);
+}
+
+.action {
+  display: grid;
+  align-items: center;
+
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: "actionIcon actionLabel actionToggle";
+
+  gap: var(--space-sm);
+
+  padding: var(--space-sm) var(--space-md);
+}
+
+.actionIcon {
+  grid-area: actionIcon;
+
+  width: var(--layout-profile-icon-size);
+  height: var(--layout-profile-icon-size);
+  color: var(--ui-profile-action-icon);
+}
+
+.actionLabel {
+  grid-area: actionLabel;
+}
+
+.actionToggle {
+  grid-area: actionToggle;
+}

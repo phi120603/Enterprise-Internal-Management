@@ -1,0 +1,1 @@
+export { VendorRecordTable } from "./VendorRecordTable";

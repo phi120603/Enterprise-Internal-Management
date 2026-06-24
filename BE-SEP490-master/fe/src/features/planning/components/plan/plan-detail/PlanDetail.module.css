@@ -1,0 +1,9 @@
+.container {
+  display: grid;
+  gap: var(--space-lg);
+  align-items: start;
+}
+
+.metricsRow {
+  margin-top: var(--space-lg);
+}

@@ -1,0 +1,37 @@
+.wrapper {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.span2 {
+  grid-column: span 2;
+}
+
+.suffixWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.suffixWrapperFull {
+  width: 100%;
+}
+
+.inputWithSuffix {
+  padding-right: calc(var(--layout-input-padding-x) + 1.2em);
+}
+
+.suffix {
+  position: absolute;
+  right: var(--layout-input-padding-x);
+  color: var(--ui-text-secondary);
+  font-weight: 500;
+  user-select: none;
+  pointer-events: none;
+}
+
+@media (--below-xs) {
+  .span2 {
+    grid-column: span 1;
+  }
+}

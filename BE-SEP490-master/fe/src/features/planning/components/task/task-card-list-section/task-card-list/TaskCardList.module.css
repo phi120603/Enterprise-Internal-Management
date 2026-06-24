@@ -1,0 +1,64 @@
+.taskList {
+  display: grid;
+  gap: 1rem;
+}
+
+.detailButton {
+  width: 100%;
+}
+
+.modalContent {
+  display: grid;
+  gap: 1rem;
+}
+
+.taskContent {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+
+.taskActions {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.sectionTitle {
+  font-size: var(--font-size-heading-3);
+  font-weight: var(--font-weight-semibold);
+}
+
+.buttonIcon {
+  width: var(--layout-button-icon-size);
+  height: var(--layout-button-icon-size);
+  fill: var(--ui-button-icon);
+  margin-inline-end: var(--space-sm);
+}
+
+.accordionContent {
+  display: grid;
+  gap: 1rem;
+  padding: var(--ui-card-padding);
+}
+
+.executionContent {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  border-radius: var(--layout-table-radius);
+  overflow: visible;
+}
+
+.executionContentModal {
+  min-width: 0;
+  max-width: 100%;
+  width: 100%;
+  overflow: visible;
+}

@@ -1,0 +1,39 @@
+.menu {
+  width: min(320px, calc(100vw - 24px));
+  padding: var(--space-sm);
+}
+
+.content {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.label {
+  color: var(--ui-text-secondary);
+}
+
+.input {
+  width: 100%;
+  border: 1px solid var(--ui-border);
+  border-radius: var(--radius-sm);
+  background: var(--ui-input-bg);
+  color: var(--ui-input-text);
+  padding: var(--space-xs) var(--space-sm);
+  outline: none;
+}
+
+.input:focus-visible {
+  border-color: var(--ui-focus-ring);
+  box-shadow: 0 0 0 2px
+    color-mix(in srgb, var(--ui-focus-ring) 25%, transparent);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-xs);
+  justify-content: flex-end;
+}
+
+.errorText {
+  color: var(--ui-danger);
+}

@@ -1,0 +1,1 @@
+export { QcDetailPage } from "./QcDetailPage";

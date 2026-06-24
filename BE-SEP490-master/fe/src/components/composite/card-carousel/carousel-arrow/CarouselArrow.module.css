@@ -1,0 +1,11 @@
+.arrowButton {
+  width: 48px; /* must match JS */
+  height: 48px;
+  flex: 0 0 48px;
+}
+
+.buttonIcon {
+  width: 100%;
+  height: 100%;
+  color: var(--ui-carousel-arrow-icon);
+}

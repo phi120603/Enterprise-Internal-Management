@@ -1,0 +1,2 @@
+﻿export { CreateVendorPage } from "./CreateVendorPage";
+

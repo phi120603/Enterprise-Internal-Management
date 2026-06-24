@@ -1,0 +1,26 @@
+@import "@/styles/page-layouts.css";
+
+.card {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.actionsRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+}
+
+.rightActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  align-items: stretch;
+}
+
+.filterSortRow {
+  display: flex;
+  gap: var(--space-md);
+}

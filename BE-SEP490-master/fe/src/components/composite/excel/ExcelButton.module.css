@@ -1,0 +1,5 @@
+.buttonIcon {
+  width: var(--layout-button-icon-size);
+  height: var(--layout-button-icon-size);
+  fill: var(--ui-button-icon);
+}

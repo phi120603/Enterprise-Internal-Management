@@ -1,0 +1,109 @@
+.appLayout {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto 1fr;
+  row-gap: var(--space-sm);
+
+  height: 100vh;
+  overflow: hidden;
+
+  background: var(--ui-bg);
+}
+
+.appLayout .navbarArea {
+  grid-column: 1 / 3;
+  grid-row: 1 / 2;
+}
+
+.appLayout .sidebarArea {
+  grid-column: 1 / 2;
+  grid-row: 1 / 3;
+}
+
+.appLayout .mainArea {
+  padding: var(--space-sm) var(--space-lg) 0;
+  background: var(--ui-bg);
+  grid-column: 2 / 3;
+  grid-row: 2 / 3;
+  position: relative;
+
+  min-height: 0;
+  overflow-y: auto;
+  overflow-anchor: none;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.mainContent {
+  flex: 1;
+  padding-bottom: var(--space-2xl);
+}
+
+.mainContentHidden {
+  visibility: hidden;
+}
+
+.scrollTopAction {
+  position: fixed;
+  bottom: calc(
+    var(--space-xl) + var(--layout-scroll-button-size) + var(--space-xl)
+  );
+  right: var(--space-xl);
+  z-index: 10;
+}
+
+.scrollBottomAction {
+  position: fixed;
+  bottom: var(--space-xl);
+  right: var(--space-xl);
+  z-index: 10;
+}
+
+.scrollActionHidden {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+/* =========================================
+   Responsive (mobile: below md = 768px)
+   ========================================= */
+@media (--below-md), (--below-h-sm) {
+  .appLayout {
+    grid-template-columns: 1fr;
+  }
+
+  .appLayout .navbarArea {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+  }
+
+  /* Sidebar is rendered as a fixed overlay; keep this in DOM but zero-space */
+  .appLayout .sidebarArea {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    width: 0;
+    height: 0;
+    overflow: visible;
+  }
+
+  .appLayout .mainArea {
+    grid-column: 1 / 2;
+    grid-row: 2 / 3;
+    padding: var(--space-sm) var(--space-md);
+  }
+}
+
+@media (--below-h-sm) {
+  .scrollTopAction {
+    bottom: calc(
+      var(--space-sm) + var(--layout-scroll-button-size) + var(--space-sm)
+    );
+    right: var(--space-md);
+  }
+
+  .scrollBottomAction {
+    bottom: var(--space-sm);
+    right: var(--space-md);
+  }
+}

@@ -1,0 +1,29 @@
+.cardTitle {
+  margin: 0 0 var(--space-md) 0;
+  font-size: var(--text-md);
+  font-weight: 600;
+}
+
+.createTriggerRow {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: var(--space-sm);
+}
+
+.createNewButton .buttonIcon {
+  width: var(--layout-button-icon-size);
+  height: var(--layout-button-icon-size);
+  fill: var(--ui-button-icon);
+}
+
+.createFormContent {
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border-primary);
+}
+
+.vendorDetailContent {
+  margin-top: var(--space-md);
+  padding-top: var(--space-md);
+  border-top: 1px solid var(--border-primary);
+}

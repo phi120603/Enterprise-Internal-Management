@@ -1,0 +1,2 @@
+export const INT_MAX = 2_147_483_647;
+export const DOUBLE_MAX = 1.7976931348623157e308;

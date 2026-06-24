@@ -1,0 +1,133 @@
+/* =========================================
+   Accordion Root
+   ========================================= */
+
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  min-width: 0;
+}
+
+/* =========================================
+   Accordion Item
+   ========================================= */
+
+.item {
+  min-width: 0;
+  background: var(--ui-card-bg);
+  border: none;
+  border-radius: var(--ui-card-radius);
+  overflow: hidden;
+  box-shadow: var(--ui-accordion-shadow);
+  transition: box-shadow var(--transition-fast);
+}
+
+.item:hover {
+  box-shadow: var(--ui-accordion-shadow-hover);
+}
+
+/* =========================================
+   Accordion Trigger (Header)
+   ========================================= */
+
+.trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: var(--space-sm);
+
+  padding: var(--ui-card-padding);
+  border: none;
+  border-radius: var(--ui-card-radius);
+
+  background: var(--ui-accordion-trigger-bg);
+  cursor: pointer;
+  user-select: none;
+
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  line-height: var(--font-line-height-base);
+  font-weight: var(--font-weight-semibold);
+
+  color: var(--ui-accordion-trigger-color);
+  text-align: left;
+
+  transition:
+    background var(--transition-fast),
+    color var(--transition-fast),
+    opacity var(--transition-fast);
+}
+
+.arrow {
+  width: var(--layout-accordion-arrow-size);
+  height: var(--layout-accordion-arrow-size);
+}
+
+.arrow svg {
+  color: var(--ui-accordion-arrow-icon);
+}
+
+/* Hover */
+.trigger:not(:disabled):not(.loading):hover {
+  opacity: var(--ui-accordion-trigger-opacity-hover);
+}
+
+/* Active */
+.trigger:active {
+  opacity: var(--ui-accordion-trigger-opacity-active);
+}
+
+.triggerDisabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Focus-visible (keyboard accessibility) */
+.trigger:focus-visible {
+  outline: 2px solid var(--ui-focus-ring);
+  outline-offset: -2px;
+}
+
+/* Open state */
+.item.open {
+  overflow: visible;
+}
+
+.item.open .trigger {
+  opacity: 1;
+  border-radius: var(--ui-card-radius) var(--ui-card-radius) 0 0;
+}
+
+/* =========================================
+   Accordion Content (Body)
+   ========================================= */
+
+.content {
+  padding: var(--ui-card-padding);
+  border-radius: 0 0 var(--ui-card-radius) var(--ui-card-radius);
+  background: var(--ui-accordion-content-bg);
+  color: var(--ui-accordion-content-color);
+
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+
+  animation: accordion-in var(--transition-fast);
+}
+
+/* =========================================
+   Animations
+   ========================================= */
+
+@keyframes accordion-in {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+  }
+}

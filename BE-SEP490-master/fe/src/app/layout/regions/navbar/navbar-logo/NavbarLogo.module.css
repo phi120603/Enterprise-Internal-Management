@@ -1,0 +1,30 @@
+.root {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.imageWrapper {
+  height: var(--layout-navbar-logo-height);
+  max-width: var(--layout-navbar-logo-max-width);
+
+  display: flex;
+  align-items: center;
+}
+
+.root:hover .imageWrapper {
+  opacity: 0.8;
+}
+
+@media (--below-md), (--below-h-sm) {
+  .imageWrapper {
+    height: var(--layout-navbar-logo-height-sm);
+  }
+}
+
+@media (--below-xs), (--below-h-xs) {
+  .imageWrapper {
+    height: var(--layout-navbar-logo-height-xs);
+  }
+}

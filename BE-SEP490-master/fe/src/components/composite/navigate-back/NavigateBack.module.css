@@ -1,0 +1,34 @@
+.backLink:not(.button),
+.backLink:not(.button):visited {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  color: var(--ui-navigate-back);
+  transition: color var(--transition-duration-short);
+
+  /* Allow the back link to remain visible and clickable even when the
+     parent container is hidden by the route-loading overlay (visibility: hidden).
+     position: relative + z-index ensures it renders above the absolute-
+     positioned LoadingState overlay sibling. */
+  visibility: visible;
+  position: relative;
+  z-index: 1;
+}
+
+.backLink:not(.button):hover {
+  color: var(--ui-navigate-back-hover);
+}
+
+.backLink > svg {
+  color: var(--ui-navigate-back);
+  transition: color var(--transition-duration-short);
+}
+
+.backLink:hover > svg {
+  color: var(--ui-navigate-back-hover);
+}
+
+.backIcon {
+  width: var(--layout-navigate-back-icon-size);
+  height: var(--layout-navigate-back-icon-size);
+}

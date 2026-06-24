@@ -1,0 +1,121 @@
+.root {
+  position: relative;
+  height: var(--layout-navbar-height);
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 var(--space-3xl);
+
+  background: var(--ui-surface);
+  border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+
+  box-shadow: var(--ui-shadow-navbar);
+  z-index: var(--z-navbar);
+}
+
+.left {
+  display: flex;
+  align-items: center;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* =========================================
+   Navbar Icon System (Layout Controlled)
+   ========================================= */
+
+/* Interactive icon button size */
+.iconButton {
+  width: var(--layout-navbar-icon-size);
+  height: var(--layout-navbar-icon-size);
+  padding: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Profile avatar inside the icon button — fill the button container */
+.profileAvatar {
+  width: 100%;
+  height: 100%;
+}
+
+/* =========================================
+   Menu button (mobile sidebar toggle)
+   ========================================= */
+.menuArea {
+  display: none;
+  align-items: center;
+}
+
+/* =========================================
+   Responsive (mobile: below md = 768px)
+   ========================================= */
+@media (--below-md), (--below-h-sm) {
+  .root {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    grid-template-areas: "menu logo right";
+    padding: 0 var(--space-md);
+    height: var(--layout-navbar-height-sm);
+  }
+
+  .menuArea {
+    display: flex;
+    grid-area: menu;
+  }
+
+  .left {
+    grid-area: logo;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .right {
+    grid-area: right;
+    justify-content: flex-end;
+  }
+
+  .iconButton {
+    width: var(--layout-navbar-icon-size-sm);
+    height: var(--layout-navbar-icon-size-sm);
+  }
+
+  /* Hide language and theme toggles on small screens */
+  .themeToggle {
+    display: none;
+  }
+}
+
+@media (--below-xs), (--below-h-xs) {
+  .root {
+    height: var(--layout-navbar-height-xs);
+    padding: 0 var(--space-sm);
+  }
+
+  .iconButton {
+    width: var(--layout-navbar-icon-size-xs);
+    height: var(--layout-navbar-icon-size-xs);
+  }
+}

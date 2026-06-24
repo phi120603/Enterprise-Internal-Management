@@ -1,0 +1,17 @@
+.content {
+  min-width: var(--layout-sort-dropdown-content-size);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.itemsViewport {
+  max-height: var(--layout-sort-dropdown-content-max-height);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+  display: grid;
+  gap: var(--space-sm);
+}

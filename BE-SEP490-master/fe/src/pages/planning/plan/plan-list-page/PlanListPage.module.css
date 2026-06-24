@@ -1,0 +1,7 @@
+@import "@/styles/page-layouts.css";
+
+.rightHeaderSection {
+  display: grid;
+  gap: var(--space-md);
+  justify-items: end;
+}

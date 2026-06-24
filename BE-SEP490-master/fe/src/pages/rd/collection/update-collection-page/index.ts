@@ -1,0 +1,1 @@
+export { UpdateCollectionPage } from "./UpdateCollectionPage";

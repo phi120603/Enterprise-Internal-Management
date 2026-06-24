@@ -1,0 +1,1 @@
+export { OutboundNoteItemDetailTable } from "./OutboundNoteItemDetailTable";

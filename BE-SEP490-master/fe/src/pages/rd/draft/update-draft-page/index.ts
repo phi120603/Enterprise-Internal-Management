@@ -1,0 +1,1 @@
+export { UpdateDraftPage } from "./UpdateDraftPage";

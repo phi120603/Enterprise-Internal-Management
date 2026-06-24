@@ -1,0 +1,10 @@
+.buttonIcon {
+  width: var(--layout-button-icon-size);
+  height: var(--layout-button-icon-size);
+  fill: var(--ui-button-icon);
+  margin-inline-end: var(--space-sm);
+}
+
+.buttonIconOnly {
+  margin-inline-end: 0;
+}

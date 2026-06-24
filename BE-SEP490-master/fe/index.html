@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      html,
+      body {
+        background-color: #edf5ff;
+      }
+
+      html[data-theme="dark"],
+      html[data-theme="dark"] body {
+        background-color: #111827;
+      }
+    </style>
+
+    <!-- Apple Touch Icons (Light Default) -->
+    <link
+      rel="apple-touch-icon"
+      sizes="57x57"
+      href="/favicons/light/apple-icon-57x57.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="57x57" href="/favicons/dark/apple-icon-57x57.png" /> -->
+
+    <link
+      rel="apple-touch-icon"
+      sizes="60x60"
+      href="/favicons/light/apple-icon-60x60.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="60x60" href="/favicons/dark/apple-icon-60x60.png" /> -->
+
+    <link
+      rel="apple-touch-icon"
+      sizes="72x72"
+      href="/favicons/light/apple-icon-72x72.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="72x72" href="/favicons/dark/apple-icon-72x72.png" /> -->
+
+    <link
+      rel="apple-touch-icon"
+      sizes="76x76"
+      href="/favicons/light/apple-icon-76x76.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="76x76" href="/favicons/dark/apple-icon-76x76.png" /> -->
+
+    <link
+      rel="apple-touch-icon"
+      sizes="114x114"
+      href="/favicons/light/apple-icon-114x114.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="114x114" href="/favicons/dark/apple-icon-114x114.png" /> -->
+
+    <link
+      rel="apple-touch-icon"
+      sizes="120x120"
+      href="/favicons/light/apple-icon-120x120.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="120x120" href="/favicons/dark/apple-icon-120x120.png" /> -->
+
+    <link
+      rel="apple-touch-icon"
+      sizes="144x144"
+      href="/favicons/light/apple-icon-144x144.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="144x144" href="/favicons/dark/apple-icon-144x144.png" /> -->
+
+    <link
+      rel="apple-touch-icon"
+      sizes="152x152"
+      href="/favicons/light/apple-icon-152x152.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="152x152" href="/favicons/dark/apple-icon-152x152.png" /> -->
+
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="/favicons/light/apple-icon-180x180.png"
+    />
+    <!-- <link rel="apple-touch-icon" sizes="180x180" href="/favicons/dark/apple-icon-180x180.png" /> -->
+
+    <!-- Android Icon -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="/favicons/light/android-icon-192x192.png"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="/favicons/dark/android-icon-192x192.png"
+      media="(prefers-color-scheme: dark)"
+    />
+
+    <!-- Standard Favicons -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/favicons/light/favicon-32x32.png"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="/favicons/dark/favicon-32x32.png"
+      media="(prefers-color-scheme: dark)"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="/favicons/light/favicon-96x96.png"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="/favicons/dark/favicon-96x96.png"
+      media="(prefers-color-scheme: dark)"
+    />
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/favicons/light/favicon-16x16.png"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="/favicons/dark/favicon-16x16.png"
+      media="(prefers-color-scheme: dark)"
+    />
+
+    <!-- Fallback -->
+    <link
+      rel="icon"
+      href="/favicons/light/favicon-32x32.png"
+      media="(prefers-color-scheme: light)"
+    />
+    <link
+      rel="icon"
+      href="/favicons/dark/favicon-32x32.png"
+      media="(prefers-color-scheme: dark)"
+    />
+
+    <!-- Manifest -->
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Windows Tile -->
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <meta
+      name="msapplication-TileImage"
+      content="/favicons/light/ms-icon-144x144.png"
+    />
+
+    <!-- Browser UI Theme Color -->
+    <meta name="theme-color" content="#ffffff" />
+    <!-- <meta name="theme-color" content="#0f172a" /> -->
+
+    <script>
+      (function () {
+        const storageKey = "app-theme";
+        const darkTheme = "dark";
+        const lightTheme = "light";
+
+        let storedTheme = null;
+
+        try {
+          const raw = localStorage.getItem(storageKey);
+          storedTheme = raw ? JSON.parse(raw) : null;
+        } catch (_error) {
+          storedTheme = null;
+        }
+
+        const theme = storedTheme === darkTheme ? darkTheme : lightTheme;
+        document.documentElement.setAttribute("data-theme", theme);
+
+        const themeColor = theme === darkTheme ? "#111827" : "#ffffff";
+        const themeColorMeta = document.querySelector(
+          'meta[name="theme-color"]',
+        );
+
+        if (themeColorMeta) {
+          themeColorMeta.setAttribute("content", themeColor);
+        }
+      })();
+    </script>
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CYM Group</title>
+  </head>
+  <body>
+    <div
+      id="app-loading"
+      aria-hidden="true"
+      style="
+        position: fixed;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: #edf5ff;
+        z-index: 9999;
+      "
+    >
+      <div
+        style="
+          width: 3.5rem;
+          height: 3.5rem;
+          border-radius: 50%;
+          border: 4px solid rgba(30, 100, 200, 0.15);
+          border-top-color: #1e64c8;
+          animation: app-spin 0.75s linear infinite;
+        "
+      ></div>
+      <style>
+        @keyframes app-spin {
+          to {
+            transform: rotate(360deg);
+          }
+        }
+        html[data-theme="dark"] #app-loading {
+          background-color: #111827;
+        }
+        html[data-theme="dark"] #app-loading > div {
+          border-color: rgba(96, 165, 250, 0.15);
+          border-top-color: #60a5fa;
+        }
+      </style>
+    </div>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

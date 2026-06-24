@@ -1,0 +1,1 @@
+export { UserDeptCard } from "./UserDeptCard";

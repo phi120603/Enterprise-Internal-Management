@@ -1,0 +1,33 @@
+export const unc = {
+  pages: {
+    list: "Quản lý UNC",
+    detail: "Chi tiết UNC",
+    create: "Tạo UNC mới",
+    update: "Cập nhật UNC",
+  },
+  labels: {
+    name: "Tên",
+    code: "Mã UNC",
+    amount: "Số tiền",
+    createdAt: "Ngày tạo",
+    processedDate: "Ngày xử lý",
+  },
+  errors: {
+    invalidId: "ID UNC không hợp lệ",
+    notFound: "Không tìm thấy UNC",
+    emptyList: "Không tìm thấy UNC nào",
+    invalidUncCode: "Mã UNC không hợp lệ.",
+    duplicateUncCode: "Mã UNC đã tồn tại.",
+    invalidAmount: "Số tiền không hợp lệ.",
+    invalidProcessedDate: "Ngày xử lý không hợp lệ.",
+    invalidData: "Dữ liệu UNC không hợp lệ.",
+    notFoundDetail: "Không tìm thấy UNC cần hiển thị.",
+    modifiedByOther: "UNC đã được chỉnh sửa bởi người khác.",
+    createFailed: "Không thể tạo UNC.",
+    updateFailed: "Không thể cập nhật UNC.",
+    loadListFailed: "Không thể tải danh sách UNC.",
+    loadDetailFailed: "Không thể tải chi tiết UNC.",
+    exportLimitExceeded: "Số lượng dữ liệu xuất vượt quá giới hạn cho phép.",
+    exportFailed: "Không thể xuất dữ liệu UNC.",
+  },
+} as const;

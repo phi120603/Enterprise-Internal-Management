@@ -1,0 +1,20 @@
+@import "@/styles/page-layouts.css";
+
+.rightHeaderSection {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.mainActions {
+  display: flex;
+}
+
+.mainActions > * {
+  flex: 1;
+}
+
+.tableActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-md);
+}

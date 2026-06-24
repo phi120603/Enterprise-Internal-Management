@@ -1,0 +1,108 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+
+  background: var(--ui-overlay);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  z-index: var(--z-modal);
+}
+
+.modal {
+  background: var(--ui-card-bg);
+  color: var(--ui-text);
+
+  border-radius: var(--ui-card-radius);
+
+  width: 100%;
+  max-height: var(--layout-modal-max-height);
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: 0 8px var(--ui-shadow-lg);
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-areas: "title closeButton";
+
+  align-items: center;
+
+  padding: var(--space-sm) var(--space-md);
+
+  border-bottom: 1px solid var(--ui-border);
+}
+
+.title {
+  grid-area: title;
+
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-semibold);
+  color: var(--ui-heading);
+}
+
+.closeButton {
+  grid-area: closeButton;
+  justify-self: end;
+}
+
+.closeButton .buttonIcon {
+  width: var(--layout-modal-close-icon-size);
+  height: var(--layout-modal-close-icon-size);
+  fill: var(--ui-close-modal-icon);
+}
+
+.body {
+  padding: var(--space-md);
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+/* Width presets */
+.width_sm {
+  max-width: var(--layout-modal-max-width-sm);
+}
+
+.width_md {
+  max-width: var(--layout-modal-max-width-md);
+}
+
+.width_lg {
+  max-width: var(--layout-modal-max-width-lg);
+}
+
+.width_xl {
+  max-width: var(--layout-modal-max-width-xl);
+}
+
+.width_content {
+  width: fit-content;
+}
+
+/* Full screen mode */
+.overlay_fullScreen {
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.fullScreen {
+  height: 100%;
+  max-height: 100%;
+  max-width: 100% !important;
+  border-radius: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.fullScreen .body {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}

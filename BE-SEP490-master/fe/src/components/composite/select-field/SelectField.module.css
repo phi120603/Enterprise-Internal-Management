@@ -1,0 +1,286 @@
+/* =========================
+   Wrapper
+========================= */
+
+.selectWrapper {
+  display: inline-flex;
+  flex-direction: column;
+  gap: var(--layout-form-gap-xs);
+  font-family: var(--font-family-primary);
+  border: transparent;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.fullWidth :global(.select__control) {
+  width: 100%;
+}
+
+/* =========================
+   React Select Base
+========================= */
+
+:global(.select__control) {
+  background: var(--ui-select-bg);
+
+  border-radius: var(--layout-select-radius);
+  border: var(--layout-input-border-width) solid var(--ui-select-border);
+
+  color: var(--ui-select-text);
+
+  min-height: var(--layout-select-height-md);
+
+  box-shadow: var(--ui-select-option-shadow);
+
+  transition:
+    border var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background var(--transition-fast);
+}
+
+:global(.select__control:hover) {
+  border-color: var(--ui-select-border-hover);
+}
+
+:global(.select__control--is-focused) {
+  border-color: var(--ui-select-focus);
+
+  box-shadow: 0 0 0 var(--layout-input-focus-ring-width)
+    var(--ui-select-focus-ring);
+}
+
+.selectWrapper.variant_primary_gradient :global(.select__control) {
+  border: none;
+}
+
+.selectWrapper.variant_primary_gradient :global(.select__control:hover) {
+  border: none;
+}
+
+.selectWrapper.variant_primary_gradient :global(.select__control--is-focused) {
+  border: none;
+}
+
+:global(.select__value-container) {
+  padding: 0 var(--layout-select-padding-x);
+}
+
+:global(.select__single-value) {
+  color: var(--ui-select-text);
+}
+
+:global(.select__placeholder) {
+  color: var(--ui-text-muted);
+}
+
+:global(.select__input-container) {
+  color: var(--ui-select-text);
+}
+
+:global(.select__control .select__dropdown-indicator) {
+  color: var(--ui-select-icon);
+}
+
+:global(.select__control .select__indicator-separator) {
+  background-color: var(--ui-select-border);
+}
+
+:global(.select__control .select__dropdown-indicator:hover) {
+  color: var(--ui-select-icon-hover);
+}
+
+:global(.select__control--menu-is-open .select__dropdown-indicator) {
+  color: var(--ui-select-icon-active);
+}
+
+:global(.select__dropdown-indicator svg) {
+  fill: currentColor;
+}
+
+/* =========================
+   Dropdown Menu
+========================= */
+
+:global(.select__menu) {
+  background: var(--ui-select-menu-bg);
+  border-radius: var(--layout-select-menu-radius);
+  box-shadow: 0 8px var(--ui-shadow-md);
+  overflow: hidden;
+  z-index: var(--z-dropdown);
+}
+
+:global(.select__menu-list) {
+  background-color: var(--ui-select-menu-bg);
+  padding: var(--space-xs) 0;
+}
+
+/* =========================
+   Options
+========================= */
+
+:global(.select__option) {
+  padding: var(--layout-select-option-padding-y)
+    var(--layout-select-option-padding-x);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+
+  color: var(--ui-select-text);
+}
+
+:global(.select__menu) :global(.select__option--is-focused),
+:global(.select__menu) :global(.select__option:hover) {
+  background: var(--ui-select-option-hover);
+}
+
+:global(.select__option:hover),
+:global(.select__option--is-focused) {
+  background: var(--ui-select-option-hover);
+  color: var(--ui-select-text);
+}
+
+:global(.select__menu) :global(.select__option--is-selected),
+:global(.select__menu) :global(.select__option--is-selected:hover),
+:global(.select__menu)
+  :global(.select__option--is-selected.select__option--is-focused) {
+  background: var(--ui-select-option-selected-bg);
+  color: var(--ui-select-option-selected-text);
+}
+
+:global(.select__option:active) {
+  background: var(--color-black);
+}
+
+/* =========================
+   Multi Select Tags
+========================= */
+
+:global(.select__multi-value) {
+  background: var(--ui-select-tag-bg);
+  border-radius: var(--layout-select-multi-radius);
+}
+
+:global(.select__multi-value__label) {
+  color: var(--ui-select-tag-text);
+  font-size: var(--font-size-xs);
+}
+
+:global(.select__multi-value__remove) {
+  color: var(--ui-select-tag-text);
+}
+
+:global(.select__multi-value__remove:hover) {
+  background: var(--ui-select-tag-remove-hover);
+  color: var(--ui-select-tag-text);
+}
+
+/* =========================
+   Sizes
+========================= */
+
+.size_sm :global(.select__control) {
+  min-height: var(--layout-select-height-sm);
+  font-size: var(--font-size-sm);
+}
+
+.size_md :global(.select__control) {
+  min-height: var(--layout-select-height-md);
+  font-size: var(--font-size-base);
+}
+
+.size_lg :global(.select__control) {
+  min-height: var(--layout-select-height-lg);
+  font-size: var(--font-size-md);
+}
+
+/* =========================
+   Variants
+========================= */
+
+.variant_primary :global(.select__control--is-focused) {
+  border-color: var(--ui-primary);
+  box-shadow: 0 0 0 var(--layout-input-focus-ring-width)
+    color-mix(in srgb, var(--ui-primary) 20%, transparent);
+}
+
+.selectWrapper.variant_primary_gradient :global(.select__control) {
+  background: var(--primary-gradient-horizontal);
+  border-radius: var(--layout-select-menu-radius);
+}
+
+.selectWrapper.variant_primary_gradient :global(.select__single-value) {
+  color: var(--ui-text-on-primary);
+}
+
+.selectWrapper.variant_primary_gradient :global(.select__placeholder) {
+  color: var(--ui-text-on-primary);
+}
+
+.selectWrapper.variant_primary_gradient :global(.select__input-container) {
+  color: var(--ui-text-on-primary);
+}
+
+.selectWrapper.variant_primary_gradient :global(.select__control--is-focused) {
+  border-color: transparent;
+  box-shadow: 0 0 0 var(--layout-input-focus-ring-width)
+    color-mix(in srgb, var(--ui-primary) 20%, transparent);
+}
+
+.variant_success :global(.select__control--is-focused) {
+  border-color: var(--ui-success);
+  box-shadow: 0 0 0 var(--layout-input-focus-ring-width)
+    color-mix(in srgb, var(--ui-success) 20%, transparent);
+}
+
+.variant_danger :global(.select__control--is-focused) {
+  border-color: var(--ui-danger);
+  box-shadow: 0 0 0 var(--layout-input-focus-ring-width)
+    color-mix(in srgb, var(--ui-danger) 20%, transparent);
+}
+
+.variant_ghost :global(.select__control) {
+  background: transparent;
+  border: 1px solid transparent;
+}
+
+.variant_ghost :global(.select__control--is-focused) {
+  border-color: var(--ui-border);
+  box-shadow: none;
+}
+
+/* =========================
+   Bottom Action
+========================= */
+
+:global(.bottomAction) {
+  padding: var(--space-sm) var(--space-md);
+  cursor: pointer;
+
+  border-top: 1px solid var(--ui-border);
+
+  color: var(--ui-link);
+  background: var(--ui-select-bottom-action-bg);
+
+  transition: background var(--transition-fast);
+}
+
+:global(.bottomAction:hover) {
+  background: var(--ui-select-bottom-action-hover);
+}
+
+/* =========================
+   Disabled State
+========================= */
+
+:global(.select__control--is-disabled .select__dropdown-indicator) {
+  display: none;
+}
+
+:global(.select__control--is-disabled .select__indicator-separator) {
+  display: none;
+}
+
+.selectWrapper:has(:global(.select__control--is-disabled)) {
+  cursor: not-allowed;
+}

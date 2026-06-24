@@ -1,0 +1,6 @@
+@import "@/styles/page-layouts.css";
+
+.planList {
+  display: grid;
+  gap: var(--space-md);
+}

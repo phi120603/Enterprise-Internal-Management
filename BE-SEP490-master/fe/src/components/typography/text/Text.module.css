@@ -1,0 +1,118 @@
+.text {
+  margin: 0;
+  color: inherit;
+}
+
+/* Sizes */
+.size_xs {
+  font-size: var(--font-size-xs);
+  line-height: var(--font-line-height-xs);
+}
+
+.size_sm {
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+}
+
+.size_base {
+  font-size: var(--font-size-base);
+  line-height: var(--font-line-height-base);
+}
+
+.size_md {
+  font-size: var(--font-size-md);
+  line-height: var(--font-line-height-md);
+}
+
+.size_lg {
+  font-size: var(--font-size-lg);
+  line-height: var(--font-line-height-lg);
+}
+
+.size_xl {
+  font-size: var(--font-size-xl);
+  line-height: var(--font-line-height-xl);
+}
+
+/* Weights */
+.weight_regular {
+  font-weight: var(--font-weight-regular);
+}
+
+.weight_medium {
+  font-weight: var(--font-weight-medium);
+}
+
+.weight_medium_semibold {
+  font-weight: var(--font-weight-medium-semibold);
+}
+
+.weight_semibold {
+  font-weight: var(--font-weight-semibold);
+}
+
+.weight_bold {
+  font-weight: var(--font-weight-bold);
+}
+
+/* Tone / Color */
+.tone_secondary {
+  color: var(--ui-text-secondary);
+}
+
+.tone_muted {
+  color: var(--ui-text-muted);
+}
+
+.tone_success {
+  color: var(--ui-success);
+}
+
+.tone_warning {
+  color: var(--ui-warning);
+}
+
+.tone_danger {
+  color: var(--ui-danger);
+}
+
+.tone_inherit {
+  color: inherit;
+}
+
+/* Alignment */
+.align_left {
+  text-align: left;
+}
+
+.align_center {
+  text-align: center;
+}
+
+.align_right {
+  text-align: right;
+}
+
+/* Truncation */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Line Clamp */
+.clamp_2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.clamp_3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

@@ -1,0 +1,21 @@
+.card {
+  min-width: 0;
+  background: var(--ui-card-bg);
+  border: none;
+  border-radius: var(--ui-card-radius);
+  padding: var(--ui-card-padding);
+  box-shadow: 10px 4px var(--ui-shadow-2xl);
+  transition: box-shadow var(--transition-fast);
+}
+
+.fullHeight {
+  height: 100%;
+}
+
+.title {
+  margin-bottom: var(--ui-card-title-spacing);
+}
+
+.hoverable:hover {
+  box-shadow: var(--ui-card-shadow-hover);
+}

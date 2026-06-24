@@ -1,0 +1,30 @@
+export const warehouse = {
+  pages: {
+    list: "Quản lý kho",
+    detail: "Chi tiết kho",
+    create: "Tạo kho mới",
+    update: "Cập nhật kho",
+  },
+  labels: {
+    name: "Tên",
+    description: "Mô tả",
+    createdAt: "Ngày tạo",
+    warehouseType: "Loại kho",
+  },
+  errors: {
+    invalidId: "ID kho không hợp lệ",
+    notFound: "Không tìm thấy kho",
+    emptyList: "Không tìm thấy kho nào",
+    invalidName: "Tên kho không hợp lệ.",
+    duplicateName: "Tên kho đã tồn tại.",
+    invalidDescription: "Mô tả kho không hợp lệ.",
+    invalidData: "Dữ liệu kho không hợp lệ.",
+    notFoundDetail: "Không tìm thấy kho cần hiển thị.",
+    modifiedByOther: "Kho đã được chỉnh sửa bởi người khác.",
+    createFailed: "Không thể tạo kho.",
+    updateFailed: "Không thể cập nhật kho.",
+    loadListFailed: "Không thể tải danh sách kho.",
+    loadDetailFailed: "Không thể tải chi tiết kho.",
+    codeGenerateFailed: "Không tạo được mã kho duy nhất.",
+  },
+} as const;

@@ -1,0 +1,16 @@
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: start;
+  gap: var(--space-lg) var(--space-xl);
+}
+
+.fillHeight {
+  height: 100%;
+}
+
+@media (--below-xs) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

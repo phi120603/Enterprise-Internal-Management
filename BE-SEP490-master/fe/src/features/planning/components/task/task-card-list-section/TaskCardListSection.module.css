@@ -1,0 +1,106 @@
+@import "@/styles/page-layouts.css";
+
+.sectionHeader {
+  margin-bottom: var(--space-md);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.exportActions {
+  display: flex;
+  flex: 1;
+  align-items: center;
+}
+
+.controlActions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: var(--space-sm);
+}
+
+.createAction {
+  display: flex;
+  width: 100%;
+}
+
+.createAction > * {
+  flex: 1;
+}
+
+.tableActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-md);
+}
+
+.xsActionLayout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.xsActionRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.xsActionsLeft {
+  display: flex;
+}
+
+.xsCreateAction {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.xsFilterSortRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}
+
+.listWrapper {
+  margin-top: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.buttonIcon {
+  width: var(--layout-button-icon-size);
+  height: var(--layout-button-icon-size);
+  fill: var(--ui-button-icon);
+  flex-shrink: 0;
+  vertical-align: middle;
+  margin-inline-end: var(--space-sm);
+}
+
+@media (--below-xs), (--below-h-sm) {
+  .header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .exportActions {
+    justify-content: center;
+  }
+
+  .controlActions {
+    align-items: stretch;
+  }
+
+  .createAction {
+    justify-content: flex-end;
+  }
+
+  .xsFilterSortRow {
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,83 @@
+import { mockExecutionList } from "../execution";
+import { type TaskExportDomain } from "./task.export";
+import { TASK_TYPE, type TaskDomain } from "./task.model";
+
+export const mockTaskList: TaskDomain[] = [
+  {
+    id: "1",
+    phaseId: "phase-1",
+    name: "Lap de cuong",
+    createdTime: "2026-01-03T08:00:00Z",
+    type: TASK_TYPE.effort,
+    status: "inProgress",
+    startDate: "2026-01-03T00:00:00Z",
+    dueDate: "2026-01-12T00:00:00Z",
+    note: "",
+    plannedValue: 15000000,
+    plannedQuantity: 10,
+    progress: 60,
+    ev: 9000000,
+    canCreateExecution: true,
+    executionCount: mockExecutionList.length,
+    executions: mockExecutionList,
+    productivity: {
+      id: "p1",
+      productivity: 10,
+      unit: "m2/h",
+      workingHoursPerDay: 8,
+    },
+    assignees: [],
+  },
+  {
+    id: "2",
+    phaseId: "phase-1",
+    name: "Kiem tra tien do",
+    createdTime: "2026-01-13T08:00:00Z",
+    type: TASK_TYPE.quantity,
+    status: "notStarted",
+    startDate: "2026-01-13T00:00:00Z",
+    dueDate: "2026-01-20T00:00:00Z",
+    note: "",
+    plannedValue: 8000000,
+    plannedQuantity: 5,
+    progress: 0,
+    ev: 0,
+    canCreateExecution: true,
+    executionCount: 0,
+    executions: [],
+    productivity: {
+      id: "p2",
+      productivity: 5,
+      unit: "pcs/h",
+      workingHoursPerDay: 8,
+    },
+    assignees: [],
+  },
+];
+
+export const mockTaskExport: TaskExportDomain[] = [
+  {
+    id: "1",
+    name: "Lap de cuong",
+    type: TASK_TYPE.effort,
+    status: "inProgress",
+    startDate: "2026-01-03T00:00:00Z",
+    dueDate: "2026-01-12T00:00:00Z",
+    plannedValue: 15000000,
+    plannedQuantity: 10,
+    progress: 60,
+    executions: 2,
+  },
+  {
+    id: "2",
+    name: "Kiem tra tien do",
+    type: TASK_TYPE.quantity,
+    status: "notStarted",
+    startDate: "2026-01-13T00:00:00Z",
+    dueDate: "2026-01-20T00:00:00Z",
+    plannedValue: 8000000,
+    plannedQuantity: 5,
+    progress: 0,
+    executions: 0,
+  },
+];

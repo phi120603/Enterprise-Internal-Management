@@ -1,0 +1,17 @@
+.cellWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--ui-table-cell-wrapper-padding);
+}
+
+.cellInput {
+  width: 100%;
+}
+
+.fabricInfoBlock {
+  margin-top: var(--space-xs);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}

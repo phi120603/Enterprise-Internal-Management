@@ -1,0 +1,20 @@
+@import "@/styles/page-layouts.css";
+
+.soft-grn-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+.sketchInfo {
+  background-color: var(--ui-surface-soft);
+  border-radius: var(--radius-md);
+  padding: var(--space-md);
+}
+
+.clearSourceAction {
+  grid-column: span 2;
+  margin-top: calc(-1 * var(--space-sm));
+  margin-bottom: var(--space-xs);
+}

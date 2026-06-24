@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  overflow: visible;
+}
+
+.viewportWrapper {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  justify-content: center;
+  overflow: visible;
+}
+
+.viewport {
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+.transition {
+  transition: transform var(--transition-normal);
+}
+
+.item {
+  flex: 0 0 auto;
+  display: flex;
+}
+
+.card {
+  box-sizing: border-box;
+  display: grid;
+  gap: var(--space-sm);
+  background: var(--ui-card-carousel-bg);
+}
+
+.imageFallback {
+  aspect-ratio: 4 / 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-surface-subtle, var(--ui-bg-muted));
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+@media (--below-xs) {
+  .cardTitle {
+    font-size: var(--font-size-xs, 0.75rem);
+  }
+}

@@ -1,0 +1,28 @@
+export const LOCAL_STORAGE_KEYS = {
+  THEME_STORAGE_KEY: "app-theme",
+  LOCALE: "app-locale",
+  ACCESS_TOKEN: "access_token",
+
+  // Form persistence
+  FORM_DATA: "formData",
+  DRAFT_FORM: "draftFormKeys",
+  SKETCH_FORM: "sketchFormKeys",
+  COLLECTION_FORM: "collectionFormKeys",
+  FABRIC_FORM: "fabricFormKeys",
+  WAREHOUSE_FORM: "warehouseFormKeys",
+  ITEM_FORM: "itemFormKeys",
+  VENDOR_FORM: "vendorFormKeys",
+  INVOICE_FORM: "invoiceFormKeys",
+  UNC_FORM: "uncFormKeys",
+  PLAN_FORM: "planFormKeys",
+  PROJECT_FORM: "projectFormKeys",
+  USER_FORM: "userFormKeys",
+  USER_FORM_PENDING_DEPT: "userFormPendingDept",
+  USER_FORM_PENDING_ROLE: "userFormPendingRole",
+  RECORD_FORM: "recordFormKeys",
+  SOFT_GRN_FORM: "softGrnFormKeys",
+  QC_FORM: "qcFormKeys",
+  REPLACEMENT_ORDER_FORM: "replacementOrderFormKeys",
+  HARD_GRN_FORM: "hardGrnFormKeys",
+  OUTBOUND_NOTE_FORM: "outboundNoteFormKeys",
+} as const;

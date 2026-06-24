@@ -1,0 +1,187 @@
+[data-theme="light"] {
+  --status-bg: #f3f6fb;
+  --status-pattern-a: rgba(44, 67, 109, 0.08);
+  --status-pattern-b: rgba(30, 41, 59, 0.05);
+  --status-overlay: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.5),
+    transparent
+  );
+  --status-card-bg: rgba(255, 255, 255, 0.78);
+  --status-card-border: rgba(44, 67, 109, 0.1);
+  --status-card-shadow: 0 24px 80px rgba(42, 58, 94, 0.18);
+  --status-badge-bg: rgba(221, 236, 255, 0.9);
+  --status-badge-border: rgba(65, 112, 185, 0.22);
+  --status-badge-text: #1f3b67;
+  --status-heading: #12223d;
+  --status-detail-bg: rgba(16, 24, 40, 0.04);
+  --status-detail-border: rgba(15, 23, 42, 0.08);
+}
+
+[data-theme="dark"] {
+  --status-bg: #07111f;
+  --status-pattern-a: rgba(125, 211, 252, 0.08);
+  --status-pattern-b: rgba(99, 102, 241, 0.08);
+  --status-overlay: linear-gradient(
+    180deg,
+    rgba(7, 17, 31, 0.18),
+    rgba(7, 17, 31, 0.72)
+  );
+  --status-card-bg: rgba(10, 20, 36, 0.82);
+  --status-card-border: rgba(148, 163, 184, 0.12);
+  --status-card-shadow: 0 28px 100px rgba(0, 0, 0, 0.4);
+  --status-badge-bg: rgba(16, 42, 67, 0.92);
+  --status-badge-border: rgba(125, 211, 252, 0.18);
+  --status-badge-text: #c3ecff;
+  --status-heading: #f5f8ff;
+  --status-detail-bg: rgba(255, 255, 255, 0.04);
+  --status-detail-border: rgba(255, 255, 255, 0.08);
+}
+
+.page {
+  position: relative;
+  height: 100%;
+  background:
+    radial-gradient(
+      circle at top left,
+      var(--status-pattern-a) 0,
+      transparent 38%
+    ),
+    radial-gradient(
+      circle at bottom right,
+      var(--status-pattern-b) 0,
+      transparent 32%
+    ),
+    var(--status-bg);
+}
+
+.pageFull {
+  display: grid;
+  grid-template-areas: "stack";
+  height: 100dvh;
+  overflow: hidden;
+}
+
+.background {
+  grid-area: stack;
+  align-self: end;
+  justify-self: stretch;
+  pointer-events: none;
+}
+
+.toggleArea {
+  grid-area: stack;
+  align-self: start;
+  justify-self: end;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  gap: 12px;
+  padding: 24px;
+}
+
+.toggleButton {
+  backdrop-filter: blur(10px);
+}
+
+.themeToggleIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.main {
+  position: relative;
+  z-index: 1;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px 48px;
+}
+
+.mainFull {
+  grid-area: stack;
+  min-height: unset;
+  padding: 32px 20px;
+}
+
+.card {
+  width: min(100%, 540px);
+  padding: 40px 32px;
+  border: 1px solid var(--status-card-border);
+  background: var(--status-card-bg);
+  box-shadow: var(--status-card-shadow);
+  backdrop-filter: blur(16px);
+  text-align: center;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 76px;
+  margin-bottom: 20px;
+  padding: 10px 18px;
+  border: 1px solid var(--status-badge-border);
+  border-radius: 999px;
+  background: var(--status-badge-bg);
+  color: var(--status-badge-text);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.copyBlock {
+  display: grid;
+  gap: 12px;
+}
+
+.heading {
+  margin: 0;
+  color: var(--status-heading);
+}
+
+.description {
+  max-width: 52ch;
+  margin-inline: auto;
+}
+
+.detail {
+  padding: 14px 16px;
+  border: 1px solid var(--status-detail-border);
+  border-radius: 16px;
+  background: var(--status-detail-bg);
+  word-break: break-word;
+  text-align: left;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+@media (max-width: 640px) {
+  .toggleArea {
+    padding: 16px 16px 0;
+  }
+
+  .main {
+    padding: 24px 16px 40px;
+  }
+
+  .card {
+    padding: 28px 20px;
+  }
+
+  .actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .actions > * {
+    width: 100%;
+  }
+}

@@ -1,0 +1,10 @@
+.button.button {
+  height: var(--layout-scroll-button-size);
+  width: var(--layout-scroll-button-size);
+}
+
+.buttonIcon {
+  width: var(--layout-scroll-button-icon-size);
+  height: var(--layout-scroll-button-icon-size);
+  fill: var(--ui-button-icon);
+}

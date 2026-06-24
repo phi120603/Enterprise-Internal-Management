@@ -1,0 +1,9 @@
+.list {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.cardContent {
+  display: grid;
+  gap: var(--space-md);
+}

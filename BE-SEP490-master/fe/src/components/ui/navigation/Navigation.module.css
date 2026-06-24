@@ -1,0 +1,240 @@
+/* ============================= */
+/* Base */
+/* ============================= */
+
+.link {
+  display: block;
+  width: 100%;
+
+  font-family: var(--font-family-primary);
+  cursor: pointer;
+
+  color: var(--ui-link);
+  text-decoration: none;
+
+  transition:
+    color var(--transition-fast),
+    background var(--transition-fast),
+    box-shadow var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.link.button {
+  box-shadow: var(--ui-button-shadow);
+}
+
+/* ============================= */
+/* Text Link States */
+/* ============================= */
+
+.link:not(.button):visited {
+  color: var(--ui-link-visited);
+}
+
+.link:not(.button).active {
+  color: var(--ui-link-active);
+}
+
+.link:not(.button):hover {
+  color: var(--ui-link-hover);
+}
+
+/* Focus */
+.link:focus-visible {
+  outline: 2px solid var(--ui-link-focus-ring);
+  outline-offset: 2px;
+}
+
+/* ============================= */
+/* Text Sizes */
+/* ============================= */
+
+.size_xs {
+  font-size: var(--font-size-xs);
+  line-height: var(--font-line-height-xs);
+}
+
+.size_sm {
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+}
+
+.size_base {
+  font-size: var(--font-size-base);
+  line-height: var(--font-line-height-base);
+}
+
+.size_md {
+  font-size: var(--font-size-md);
+  line-height: var(--font-line-height-md);
+}
+
+.size_lg {
+  font-size: var(--font-size-lg);
+  line-height: var(--font-line-height-lg);
+}
+
+.size_xl {
+  font-size: var(--font-size-xl);
+  line-height: var(--font-line-height-xl);
+}
+
+/* ============================= */
+/* Font Weights */
+/* ============================= */
+
+.weight_regular {
+  font-weight: var(--font-weight-regular);
+}
+
+.weight_medium {
+  font-weight: var(--font-weight-medium);
+}
+
+.weight_medium_semibold {
+  font-weight: var(--font-weight-medium-semibold);
+}
+
+.weight_semibold {
+  font-weight: var(--font-weight-semibold);
+}
+
+.weight_bold {
+  font-weight: var(--font-weight-bold);
+}
+
+/* ============================= */
+/* Button Mode */
+/* ============================= */
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: var(--space-sm) var(--space-md);
+  border-radius: var(--radius-md);
+
+  border: 1px solid transparent;
+  text-decoration: none;
+
+  box-shadow: 0 1px var(--ui-shadow-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+/* ============================= */
+/* Button Variants */
+/* ============================= */
+
+/* Primary */
+.variant_primary {
+  background: var(--ui-primary);
+  color: var(--ui-text-on-primary);
+}
+
+.variant_primary:hover {
+  background: var(--ui-primary-hover);
+  color: var(--ui-text-on-primary);
+}
+
+/* Primary Gradient */
+.variant_primary_gradient {
+  background: var(--primary-gradient-horizontal);
+  color: var(--ui-text-on-primary);
+  border: none;
+  background-size: 140% 100%; /* allow horizontal movement */
+  background-position: right; /* start on the right */
+  transition: background-position var(--transition-normal);
+  white-space: nowrap;
+}
+
+.variant_primary_gradient:hover {
+  color: var(--ui-text-on-primary);
+  background-position: left; /* slide to the left */
+}
+
+/* Success */
+.variant_success {
+  background: var(--ui-success);
+  color: var(--ui-text-on-success);
+}
+
+.variant_success:hover {
+  background: var(--ui-success-hover);
+  color: var(--ui-text-on-success);
+}
+
+/* Danger */
+.variant_danger {
+  background: var(--ui-danger);
+  color: var(--ui-text-on-danger);
+}
+
+.variant_danger:hover {
+  background: var(--ui-danger-hover);
+  color: var(--ui-text-on-danger);
+}
+
+/* Ghost */
+.variant_ghost {
+  background: transparent;
+  color: var(--ui-primary);
+  border: 1px solid var(--ui-border);
+}
+
+.variant_ghost:hover {
+  background: var(--ui-surface-hover);
+  color: var(--ui-primary);
+}
+
+/* Icon-only */
+.icon {
+  padding: 0;
+  width: var(--layout-button-height-md);
+  height: var(--layout-button-height-md);
+  aspect-ratio: 1 / 1;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon svg {
+  margin-inline-end: 0;
+}
+
+/* Radius */
+.radius_sm {
+  border-radius: var(--radius-sm);
+}
+
+.radius_md {
+  border-radius: var(--radius-md);
+}
+
+.radius_lg {
+  border-radius: var(--radius-lg);
+}
+
+.radius_full {
+  border-radius: var(--radius-full);
+}
+
+/* ============================= */
+/* Active / Disabled */
+/* ============================= */
+
+/* Active button */
+.button.active {
+  box-shadow: 0 4px var(--ui-shadow-md);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+/* Disabled */
+.disabled,
+.link[aria-disabled="true"] {
+  opacity: 0.6;
+  pointer-events: none;
+  cursor: not-allowed;
+}

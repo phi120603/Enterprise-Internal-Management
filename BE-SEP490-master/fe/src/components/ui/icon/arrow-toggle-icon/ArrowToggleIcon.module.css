@@ -1,0 +1,10 @@
+.arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform var(--transition-fast);
+}
+
+.open {
+  transform: rotate(90deg);
+}

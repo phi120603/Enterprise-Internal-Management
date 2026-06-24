@@ -1,0 +1,71 @@
+.heading {
+  margin: 0;
+  font-weight: var(--ui-font-weight-semibold);
+  line-height: var(--line-height-tight);
+  color: inherit;
+}
+
+/* Sizes */
+.h1 {
+  font-size: var(--font-size-h1);
+}
+
+.h2 {
+  font-size: var(--font-size-h2);
+}
+
+.h3 {
+  font-size: var(--font-size-h3);
+}
+
+.h4 {
+  font-size: var(--font-size-h4);
+}
+
+.h5 {
+  font-size: var(--font-size-h5);
+}
+
+.h6 {
+  font-size: var(--font-size-h6);
+}
+
+/* Weight modifiers */
+.weight_regular {
+  font-weight: var(--font-weight-regular);
+}
+
+.weight_medium {
+  font-weight: var(--font-weight-medium);
+}
+
+.weight_semibold {
+  font-weight: var(--font-weight-semibold);
+}
+
+.weight_bold {
+  font-weight: var(--font-weight-bold);
+}
+
+/* Muted */
+.muted {
+  color: var(--ui-text-muted);
+}
+
+/* Truncate */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Clamp (multi-line) */
+.clamp {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+
+  /* Standard + WebKit */
+  line-clamp: var(--line-clamp, 2);
+  -webkit-line-clamp: var(--line-clamp, 2);
+}

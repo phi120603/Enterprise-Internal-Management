@@ -1,0 +1,119 @@
+.colorTrigger {
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.colorTriggerContent {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.collapseIcon {
+  display: flex;
+  justify-content: center;
+  width: var(--layout-rich-toolbar-button-icon-size);
+}
+
+.collapseIcon svg {
+  width: 100%;
+  height: 100%;
+  color: var(--ui-rich-toolbar-button-icon);
+}
+
+.triggerLabel {
+  text-align: left;
+}
+
+.colorMenu {
+  min-width: 220px;
+}
+
+.colorItem {
+  width: 100%;
+  justify-content: flex-start;
+  min-width: 0;
+  color: var(--ui-rich-toolbar-button-text);
+}
+
+.colorItemContent {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.colorItem:hover {
+  color: var(--ui-rich-toolbar-button-text);
+}
+
+.colorItemActive {
+  background: var(--ui-rich-toolbar-button-active-bg);
+  color: var(--ui-rich-toolbar-button-active-text);
+}
+
+.colorItemLabel {
+  margin: 0;
+  text-align: left;
+}
+
+.colorSwatch {
+  width: 0.875rem;
+  height: 0.875rem;
+  flex: 0 0 0.875rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--ui-border-strong);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.25);
+}
+
+.colorSwatchDefault {
+  background: linear-gradient(
+    135deg,
+    var(--ui-text) 0%,
+    var(--ui-text) 42%,
+    var(--ui-surface) 42%,
+    var(--ui-surface) 58%,
+    var(--ui-border) 58%,
+    var(--ui-border) 100%
+  );
+}
+
+.colorMenuFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-top: var(--space-xs);
+  padding: var(--space-sm) var(--space-md) var(--space-xs);
+  border-top: 1px solid var(--ui-rich-toolbar-border);
+}
+
+.customColorLabel {
+  color: var(--ui-text-muted);
+  line-height: 1;
+}
+
+.colorInput {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--ui-rich-toolbar-border);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  cursor: pointer;
+}
+
+.colorInput::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.colorInput::-webkit-color-swatch {
+  border: none;
+  border-radius: calc(var(--radius-sm) - 1px);
+}
+
+.colorInput::-moz-color-swatch {
+  border: none;
+  border-radius: calc(var(--radius-sm) - 1px);
+}

@@ -1,0 +1,1 @@
+export { DetailFieldValue } from "./DetailFieldValue";

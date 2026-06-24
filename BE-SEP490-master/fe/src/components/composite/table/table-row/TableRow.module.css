@@ -1,0 +1,12 @@
+.row {
+  background: var(--ui-table-row-alt);
+  transition: background var(--transition-fast);
+}
+
+.row:nth-child(even) {
+  background: var(--ui-table-row-even);
+}
+
+.selected {
+  background: var(--ui-primary-soft);
+}

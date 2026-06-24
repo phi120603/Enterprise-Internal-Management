@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.container button {
+  border: 0;
+}
+
+.container button:not(.currentPage) > span {
+  color: var(--ui-pagination-text);
+}
+
+.pages {
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.buttonIcon {
+  width: var(--layout-pagination-icon-size);
+  height: var(--layout-pagination-icon-size);
+  fill: var(--ui-icon-default);
+}

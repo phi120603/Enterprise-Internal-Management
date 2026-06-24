@@ -1,0 +1,24 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-sub-list-gap);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.bulkCreateButton {
+  width: fit-content;
+}
+
+.sectionTitle {
+  margin: 0;
+}
+
+.addButtonRow {
+  display: flex;
+  align-items: center;
+}

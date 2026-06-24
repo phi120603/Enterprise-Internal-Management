@@ -1,0 +1,1 @@
+export { UpdateSoftGrnPage } from "./UpdateSoftGrnPage";

@@ -1,0 +1,24 @@
+.head {
+  padding: var(--space-md);
+
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+
+  background: transparent; /* important */
+  color: var(--ui-table-header-text);
+
+  border: none;
+  white-space: nowrap;
+}
+
+.left {
+  text-align: left;
+}
+
+.center {
+  text-align: center;
+}
+
+.right {
+  text-align: right;
+}

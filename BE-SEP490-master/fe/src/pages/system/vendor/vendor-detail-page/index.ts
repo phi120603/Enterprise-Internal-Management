@@ -1,0 +1,2 @@
+﻿export { VendorDetailPage } from "./VendorDetailPage";
+

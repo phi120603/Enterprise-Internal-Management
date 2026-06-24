@@ -1,0 +1,34 @@
+.loginForm {
+  display: grid;
+  gap: var(--space-sm);
+
+  width: var(--layout-auth-area-width);
+}
+
+@media (--below-sm) {
+  .loginForm {
+    width: 100%;
+    padding-inline: var(--space-lg);
+  }
+}
+
+@media (--below-h-sm) {
+  .loginForm {
+    /* Shrink inputs and field gaps to fit the short landscape viewport */
+    --layout-control-height-xl: var(--layout-control-height-base);
+    --layout-form-gap-xxl: var(--space-sm);
+    gap: var(--space-2xs);
+  }
+}
+
+.forgotPasswordLink {
+  justify-self: end;
+}
+
+.submitSection {
+  /* height: 50px;
+  min-width: 200px;
+  width: calc(var(--layout-auth-area-width) / 4); */
+
+  justify-self: center;
+}

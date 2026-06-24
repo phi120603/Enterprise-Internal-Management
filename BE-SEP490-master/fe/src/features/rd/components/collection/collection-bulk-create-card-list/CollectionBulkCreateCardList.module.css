@@ -1,0 +1,11 @@
+.cardActions {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-items: flex-end;
+}
+
+.actionButtons {
+  display: flex;
+  gap: 8px;
+}

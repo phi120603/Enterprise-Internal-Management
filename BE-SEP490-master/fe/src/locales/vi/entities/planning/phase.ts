@@ -1,0 +1,45 @@
+export const phase = {
+  pages: {
+    list: "Quản lý giai đoạn",
+    detail: "Chi tiết giai đoạn",
+    create: "Tạo giai đoạn mới",
+    update: "Cập nhật giai đoạn",
+  },
+  labels: {
+    name: "Tên giai đoạn",
+    description: "Mô tả",
+    createdTime: "Ngày tạo",
+    status: "Trạng thái",
+    planStartDate: "Ngày bắt đầu kế hoạch",
+    planDueDate: "Ngày kết thúc kế hoạch",
+    startDate: "Ngày bắt đầu",
+    dueDate: "Ngày kết thúc",
+    taskCount: "Số tác vụ",
+    cardTitle: "Giai đoạn",
+    progress: "Tiến độ",
+  },
+  actions: {
+    viewDetail: "Xem chi tiết giai đoạn",
+  },
+  errors: {
+    invalidId: "ID giai đoạn không hợp lệ",
+    notFound: "Không tìm thấy giai đoạn",
+    emptyList: "Không tìm thấy giai đoạn nào",
+    invalidName: "Tên giai đoạn không hợp lệ.",
+    duplicateName: "Tên giai đoạn đã tồn tại.",
+    invalidData: "Dữ liệu giai đoạn không hợp lệ.",
+    notFoundDetail: "Không tìm thấy giai đoạn cần hiển thị.",
+    modifiedByOther: "Giai đoạn đã được chỉnh sửa bởi người khác.",
+    createFailed: "Không thể tạo giai đoạn.",
+    updateFailed: "Không thể cập nhật giai đoạn.",
+    loadListFailed: "Không thể tải danh sách giai đoạn.",
+    loadDetailFailed: "Không thể tải chi tiết giai đoạn.",
+    exportFailed: "Không thể xuất danh sách giai đoạn.",
+    outsidePlanRange: "Giai đoạn phải nằm trong khoảng thời gian của kế hoạch.",
+    startBeforePlanStart:
+      "Ngày bắt đầu giai đoạn không được sớm hơn ngày bắt đầu kế hoạch.",
+    dueDateAfterPlanDue:
+      "Ngày kết thúc giai đoạn không được muộn hơn ngày kết thúc kế hoạch.",
+    invalidDateRange: "Ngày bắt đầu phải trước hoặc bằng ngày kết thúc.",
+  },
+} as const;

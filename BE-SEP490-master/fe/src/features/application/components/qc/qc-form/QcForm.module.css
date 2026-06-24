@@ -1,0 +1,26 @@
+@import "@/styles/page-layouts.css";
+
+.qc-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+.itemsSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.itemsHint {
+  margin: 0;
+  color: var(--color-text-muted, #6b7280);
+  font-size: var(--font-size-sm, 0.875rem);
+}
+
+.submitSection {
+  display: flex;
+  justify-content: flex-end;
+}

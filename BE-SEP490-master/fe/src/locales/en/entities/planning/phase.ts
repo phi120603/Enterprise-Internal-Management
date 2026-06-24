@@ -1,0 +1,45 @@
+export const phase = {
+  pages: {
+    list: "Phase management",
+    detail: "Phase detail",
+    create: "Create new phase",
+    update: "Update phase",
+  },
+  labels: {
+    name: "Phase name",
+    description: "Description",
+    createdTime: "Created date",
+    status: "Status",
+    planStartDate: "Plan start date",
+    planDueDate: "Plan due date",
+    startDate: "Start date",
+    dueDate: "Due date",
+    taskCount: "Task count",
+    cardTitle: "Phase",
+    progress: "Progress",
+  },
+  actions: {
+    viewDetail: "View phase detail",
+  },
+  errors: {
+    invalidId: "Invalid phase ID",
+    notFound: "Phase not found",
+    emptyList: "No phases found",
+    invalidName: "Phase name is invalid.",
+    duplicateName: "Phase name already exists.",
+    invalidData: "Phase data is invalid.",
+    notFoundDetail: "The requested phase could not be found.",
+    modifiedByOther: "The phase was modified by someone else.",
+    createFailed: "Failed to create the phase.",
+    updateFailed: "Failed to update the phase.",
+    loadListFailed: "Failed to load the phase list.",
+    loadDetailFailed: "Failed to load phase details.",
+    exportFailed: "Failed to export the phase list.",
+    outsidePlanRange: "Phase must be within the plan's time range.",
+    startBeforePlanStart:
+      "Phase start date cannot be earlier than the plan start date.",
+    dueDateAfterPlanDue:
+      "Phase due date cannot be later than the plan due date.",
+    invalidDateRange: "Start date must be before or equal to due date.",
+  },
+} as const;

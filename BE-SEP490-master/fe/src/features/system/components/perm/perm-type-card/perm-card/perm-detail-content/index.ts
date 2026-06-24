@@ -1,0 +1,1 @@
+export { PermDetailContent } from "./PermDetailContent";

@@ -1,0 +1,54 @@
+.imageWrapper {
+  position: relative;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.imageWrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0);
+  transition: background var(--transition-normal);
+  border-radius: inherit;
+  pointer-events: none;
+}
+
+.imageWrapper:hover::after {
+  background: rgba(0, 0, 0, 0.3);
+}
+
+.hoverIcon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.8);
+  color: #fff;
+  opacity: 0;
+  transition:
+    opacity var(--transition-normal),
+    transform var(--transition-normal);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.imageWrapper:hover .hoverIcon {
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1);
+}
+
+.actions {
+  margin-top: var(--space-sm);
+  display: flex;
+  justify-content: center;
+}
+
+.previewImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+  border-radius: var(--radius-sm);
+}

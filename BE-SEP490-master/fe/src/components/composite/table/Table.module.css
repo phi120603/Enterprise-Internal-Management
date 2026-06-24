@@ -1,0 +1,23 @@
+.table {
+  border-collapse: collapse;
+  width: 100%;
+  background: var(--ui-surface);
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+/* Continuous gradient across header */
+.table thead tr {
+  background: var(--ui-table-header-bg);
+}
+
+/* Rounded header corners */
+.table thead tr th:first-child {
+  border-top-left-radius: var(--layout-table-radius);
+}
+
+.table thead tr th:last-child {
+  border-top-right-radius: var(--layout-table-radius);
+}

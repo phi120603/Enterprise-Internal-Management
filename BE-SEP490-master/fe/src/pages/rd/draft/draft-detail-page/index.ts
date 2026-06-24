@@ -1,0 +1,1 @@
+export { DraftDetailPage } from "./DraftDetailPage";

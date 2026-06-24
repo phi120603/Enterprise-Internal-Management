@@ -1,0 +1,78 @@
+.value {
+  padding: var(--layout-input-padding-y) var(--layout-input-padding-x);
+  border-radius: var(--layout-input-radius);
+  border: 0;
+
+  background-color: var(--ui-input-bg);
+  box-shadow: 6px 3px var(--ui-shadow-2xl);
+  color: var(--ui-input-text);
+
+  box-sizing: border-box;
+  line-height: 1;
+  min-width: 0;
+  max-width: 100%;
+
+  display: flex;
+  align-items: center;
+}
+
+/* text sizes */
+.size_xs {
+  font-size: var(--font-size-xs);
+}
+
+.size_sm {
+  font-size: var(--font-size-sm);
+}
+
+.size_base {
+  font-size: var(--font-size-base);
+}
+
+.size_md {
+  font-size: var(--font-size-md);
+}
+
+.size_lg {
+  font-size: var(--font-size-lg);
+}
+
+.size_xl {
+  font-size: var(--font-size-xl);
+}
+
+/* heights (must match Input component) */
+.height_xs {
+  height: var(--layout-input-height-xs);
+  line-height: var(--font-line-height-xs);
+}
+
+.height_sm {
+  height: var(--layout-input-height-sm);
+  line-height: var(--font-line-height-sm);
+}
+
+.height_base {
+  height: var(--layout-input-height-base);
+  line-height: var(--font-line-height-base);
+}
+
+.height_md {
+  height: var(--layout-input-height-md);
+  line-height: var(--font-line-height-md);
+}
+
+.height_lg {
+  height: var(--layout-input-height-lg);
+  line-height: var(--font-line-height-lg);
+}
+
+.height_xl {
+  height: var(--layout-input-height-xl);
+  line-height: var(--font-line-height-xl);
+}
+
+/* width */
+.fullWidth {
+  width: 100%;
+}

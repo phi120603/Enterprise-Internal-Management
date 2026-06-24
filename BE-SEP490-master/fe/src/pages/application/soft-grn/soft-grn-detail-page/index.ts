@@ -1,0 +1,1 @@
+export { SoftGrnDetailPage } from "./SoftGrnDetailPage";

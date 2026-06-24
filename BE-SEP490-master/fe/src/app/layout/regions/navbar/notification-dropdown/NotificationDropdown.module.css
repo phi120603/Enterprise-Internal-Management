@@ -1,0 +1,54 @@
+.wrapper {
+  position: relative;
+  display: flex;
+}
+
+.content {
+  width: var(--layout-notification-dropdown-width);
+  max-width: var(--layout-notification-dropdown-max-width);
+  max-height: var(--layout-notification-dropdown-max-height);
+
+  background: var(--ui-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 4px var(--ui-shadow-md);
+
+  padding: var(--space-sm) 0;
+  overflow-y: auto;
+}
+
+@media (--below-md), (--below-h-sm) {
+  .content {
+    width: min(var(--layout-notification-dropdown-width), var(--layout-notification-dropdown-max-width));
+  }
+}
+
+.header {
+  padding: 8px 12px;
+}
+
+.empty {
+  padding: 12px;
+}
+
+.item {
+  display: grid;
+  justify-content: start;
+  gap: 4px;
+  padding: 8px 12px;
+}
+
+.iconWrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Badge positioning */
+.badge {
+  position: absolute;
+  top: -4px;
+  right: -6px;
+
+  z-index: var(--z-base);
+}

@@ -1,0 +1,1 @@
+export { SketchProposalDetail } from "./SketchProposalDetail";

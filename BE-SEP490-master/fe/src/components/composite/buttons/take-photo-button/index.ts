@@ -1,0 +1,1 @@
+export { TakePhotoButton } from "./TakePhotoButton";

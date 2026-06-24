@@ -1,0 +1,33 @@
+export const unc = {
+  pages: {
+    list: "UNC management",
+    detail: "UNC detail",
+    create: "Create new UNC",
+    update: "Update UNC",
+  },
+  labels: {
+    name: "Name",
+    code: "UNC code",
+    amount: "Amount",
+    createdAt: "Created at",
+    processedDate: "Processed date",
+  },
+  errors: {
+    invalidId: "Invalid UNC ID",
+    notFound: "UNC not found",
+    emptyList: "No UNCs found",
+    invalidUncCode: "UNC code is invalid.",
+    duplicateUncCode: "UNC code already exists.",
+    invalidAmount: "Amount is invalid.",
+    invalidProcessedDate: "Processed date is invalid.",
+    invalidData: "UNC data is invalid.",
+    notFoundDetail: "The requested UNC could not be found.",
+    modifiedByOther: "The UNC was modified by someone else.",
+    createFailed: "Failed to create the UNC.",
+    updateFailed: "Failed to update the UNC.",
+    loadListFailed: "Failed to load the UNC list.",
+    loadDetailFailed: "Failed to load UNC details.",
+    exportLimitExceeded: "The export exceeds the allowed data limit.",
+    exportFailed: "Failed to export UNC data.",
+  },
+} as const;

@@ -1,0 +1,1 @@
+export { QcForm } from "./QcForm";

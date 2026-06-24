@@ -1,0 +1,99 @@
+/* Structural wrapper */
+.item {
+  width: 100%;
+}
+
+/* Shared interactive row (used by NavLink + Dropdown trigger) */
+.itemRow {
+  width: 100%;
+  display: grid;
+  align-items: center;
+
+  grid-template-columns: var(--layout-sidebar-label-icon-size) 1fr var(
+      --layout-sidebar-collapse-icon-size
+    );
+  grid-template-areas: "itemIcon labelWrapper collapseIcon";
+
+  margin: var(--space-md) 0;
+  gap: 0.75rem;
+  padding: 0.65rem 1.25rem;
+
+  background: transparent;
+  border: none;
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  font: inherit;
+
+  color: var(--ui-sidebar-text);
+  font-size: var(--font-size-md);
+  font-weight: var(--font-weight-medium-semibold);
+  cursor: pointer;
+
+  transition:
+    background var(--transition-fast),
+    color var(--transition-fast);
+}
+
+.itemRow svg {
+  transition: color var(--transition-fast);
+  color: var(--ui-sidebar-icon);
+}
+
+.itemRow:not(.button):visited {
+  color: var(--ui-sidebar-text);
+}
+
+.itemRow:not(:disabled):not(.loading):not(.button).active {
+  background: var(--ui-sidebar-active-bg);
+  color: var(--ui-sidebar-active-text);
+}
+
+.itemRow:not(:disabled):not(.loading):not(.button):hover {
+  background: var(--ui-sidebar-hover);
+  color: var(--ui-sidebar-active-text);
+}
+
+.itemRow:not(:disabled):not(.loading):not(.button):hover svg,
+.itemRow:not(:disabled):not(.loading):not(.button).active svg {
+  color: var(--ui-sidebar-icon-active);
+}
+
+/* Grid slots */
+.itemIcon {
+  grid-area: itemIcon;
+  display: flex;
+  justify-content: center;
+  width: var(--layout-sidebar-label-icon-size);
+}
+
+.labelWrapper {
+  grid-area: labelWrapper;
+  display: flex;
+  align-items: center;
+  text-align: start;
+  gap: 0.5rem;
+
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.collapseIcon {
+  grid-area: collapseIcon;
+  display: flex;
+  justify-content: center;
+  width: var(--layout-sidebar-collapse-icon-size);
+}
+
+/* Optional dot (depth >= 3) */
+.withDot {
+  position: relative;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  flex-shrink: 0;
+}

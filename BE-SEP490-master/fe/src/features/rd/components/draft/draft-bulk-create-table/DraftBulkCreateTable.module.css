@@ -1,0 +1,21 @@
+.cellWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: var(--ui-table-cell-wrapper-padding);
+}
+
+.cellInput {
+  width: 100%;
+}
+
+.cellError {
+  padding-left: 2px;
+}
+
+.actionsCell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}

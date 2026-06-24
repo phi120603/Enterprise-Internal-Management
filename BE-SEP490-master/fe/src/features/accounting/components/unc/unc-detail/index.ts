@@ -1,0 +1,1 @@
+export { UncDetail } from "./UncDetail";

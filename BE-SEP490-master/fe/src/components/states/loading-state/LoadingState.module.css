@@ -1,0 +1,22 @@
+.loadingState {
+  display: grid;
+  place-items: center;
+  color: var(--ui-loading-spinner-color);
+}
+
+.appArea {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.fullScreen {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-loading-spinner);
+}
+
+.compact {
+  width: 100%;
+  min-height: var(--layout-loading-compact-min-height);
+}

@@ -1,0 +1,13 @@
+.git
+.gitignore
+.gitattributes
+.mvn
+fe/
+node_modules/
+target/
+*.cmd
+*.bat
+Dockerfile
+.dockerignore
+README.md
+db-script/

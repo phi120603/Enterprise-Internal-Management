@@ -1,0 +1,76 @@
+.wrapper {
+  width: 100%;
+}
+
+.root {
+  display: flex;
+  width: 100%;
+}
+
+.trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  width: 100%;
+  height: var(--layout-control-height-base);
+
+  padding: 0 var(--layout-input-padding-x);
+
+  border: var(--layout-input-border-width) solid var(--ui-input-border);
+  border-radius: var(--layout-input-radius);
+
+  background: var(--ui-input-bg);
+  color: var(--ui-input-text);
+
+  font-size: var(--font-size-sm);
+  line-height: var(--font-line-height-sm);
+
+  cursor: pointer;
+
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background var(--transition-fast);
+}
+
+.trigger:hover {
+  border-color: var(--ui-border-strong);
+}
+
+.trigger:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 var(--layout-input-focus-ring-width)
+    color-mix(in srgb, var(--ui-focus-ring) 20%, transparent);
+}
+
+.dropdown {
+  background: var(--ui-calendar-bg);
+
+  border: 1px solid var(--ui-border);
+  border-radius: var(--radius-md);
+
+  box-shadow: 0 4px var(--ui-shadow-md);
+
+  padding: var(--space-sm);
+
+  z-index: var(--z-dropdown);
+}
+
+.placeholder {
+  color: var(--ui-text-muted);
+}
+
+.arrow {
+  width: var(--layout-date-picker-trigger-icon-size);
+  height: var(--layout-date-picker-trigger-icon-size);
+}
+
+.rangeText {
+  white-space: nowrap;
+}
+
+.rangeCalendar {
+  display: flex;
+  gap: var(--space-md);
+}

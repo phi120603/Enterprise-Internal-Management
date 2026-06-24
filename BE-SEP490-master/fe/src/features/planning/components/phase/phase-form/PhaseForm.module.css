@@ -1,0 +1,5 @@
+@import "@/styles/page-layouts.css";
+
+.sectionDivider {
+  grid-column: 1 / -1;
+}

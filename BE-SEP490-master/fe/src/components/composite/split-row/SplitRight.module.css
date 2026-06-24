@@ -1,0 +1,4 @@
+.container {
+  grid-area: right;
+  display: contents;
+}

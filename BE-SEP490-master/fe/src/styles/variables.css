@@ -1,0 +1,164 @@
+/* =========================================
+   Custom Media Queries (postcss-preset-env)
+   ========================================= */
+@custom-media --xs (min-width: 480px);
+@custom-media --sm (min-width: 640px);
+@custom-media --md (min-width: 768px);
+@custom-media --lg (min-width: 1024px);
+@custom-media --xl (min-width: 1280px);
+@custom-media --2xl (min-width: 1536px);
+
+@custom-media --below-xs (max-width: 479px);
+@custom-media --below-sm (max-width: 639px);
+@custom-media --below-md (max-width: 767px);
+@custom-media --below-lg (max-width: 1023px);
+@custom-media --below-xl (max-width: 1279px);
+@custom-media --below-2xl (max-width: 1535px);
+
+/* Height breakpoints — for landscape phone and short-viewport handling */
+@custom-media --h-xs (min-height: 320px);
+@custom-media --h-sm (min-height: 400px);
+@custom-media --h-md (min-height: 500px);
+@custom-media --h-lg (min-height: 600px);
+@custom-media --h-xl (min-height: 768px);
+
+@custom-media --below-h-xs (max-height: 319px);
+@custom-media --below-h-sm (max-height: 399px);
+@custom-media --below-h-md (max-height: 499px);
+@custom-media --below-h-lg (max-height: 599px);
+@custom-media --below-h-xl (max-height: 767px);
+
+:root {
+  /* Primary (Blue) */
+  --color-blue-50: #edf5ff;
+  --color-blue-100: #d7e9ff;
+  --color-blue-200: #b5d6ff;
+  --color-blue-300: #91c2f7;
+  --color-blue-400: #6eadeb;
+  --color-blue-500: #4f97df;
+  --color-blue-600: #3a7fc6; /* primary */
+  --color-blue-700: #2f69ad;
+  --color-blue-800: #245592;
+  --color-blue-900: #0e2a52;
+
+  /* Secondary Blue (Saturated Variant) */
+  --color-blue-vivid-50: #e6f2ff;
+  --color-blue-vivid-100: #cce3ff;
+  --color-blue-vivid-200: #99c7ff;
+  --color-blue-vivid-300: #66aaff;
+  --color-blue-vivid-400: #338eff;
+  --color-blue-vivid-500: #0072ff;
+  --color-blue-vivid-600: #005fe0;
+  --color-blue-vivid-700: #004ec2;
+  --color-blue-vivid-800: #003da3;
+  --color-blue-vivid-900: #002c7a;
+
+  /* Success (Green) */
+  --color-green-50: #f0fdf4;
+  --color-green-100: #dcfce7;
+  --color-green-200: #bbf7d0;
+  --color-green-300: #86efac;
+  --color-green-400: #4ade80;
+  --color-green-500: #22c55e;
+  --color-green-600: #16a34a;
+  --color-green-700: #15803d;
+  --color-green-800: #166534;
+  --color-green-900: #14532d;
+
+  /* Danger (Red) */
+  --color-red-50: #fef2f2;
+  --color-red-100: #fee2e2;
+  --color-red-200: #fecaca;
+  --color-red-300: #fca5a5;
+  --color-red-400: #f87171;
+  --color-red-500: #ef4444;
+  --color-red-600: #dc2626;
+  --color-red-700: #b91c1c;
+  --color-red-800: #991b1b;
+  --color-red-900: #7f1d1d;
+
+  /* Warning (Yellow) */
+  --color-yellow-50: #fefce8;
+  --color-yellow-100: #fef9c3;
+  --color-yellow-200: #fef08a;
+  --color-yellow-300: #fde047;
+  --color-yellow-400: #facc15;
+  --color-yellow-500: #eab308;
+  --color-yellow-600: #ca8a04;
+  --color-yellow-700: #a16207;
+  --color-yellow-800: #854d0e;
+  --color-yellow-900: #713f0b;
+
+  /* Neutral / Gray Scale */
+  --color-white: #ffffff;
+  --color-gray-50: #f9fafb;
+  --color-gray-100: #f3f4f6;
+  --color-gray-200: #e5e7eb;
+  --color-gray-300: #d1d5db;
+  --color-gray-400: #9ca3af;
+  --color-gray-500: #6b7280;
+  --color-gray-600: #4b5563;
+  --color-gray-700: #374151;
+  --color-gray-800: #1f2937;
+  --color-gray-900: #111827;
+  --color-black: #000000;
+
+  /* Spacing Scale */
+  --space-2xs: 0.125rem; /* 2px */
+  --space-xs: 0.25rem; /* 4px */
+  --space-sm: 0.5rem; /* 8px */
+  --space-md: 1rem; /* 16px */
+  --space-lg: 1.5rem; /* 24px */
+  --space-xl: 2rem; /* 32px */
+  --space-2xl: 3rem; /* 48px */
+  --space-3xl: 4rem; /* 64px */
+
+  /* Radius Scale */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Typography */
+  --font-family-primary: Arial, Helvetica, sans-serif;
+
+  --font-size-xs: 0.75rem; /* 12px */
+  --font-size-sm: 0.875rem; /* 14px */
+  --font-size-base: 1rem; /* 16px */
+  --font-size-md: 1.125rem; /* 18px */
+  --font-size-lg: 1.25rem; /* 20px */
+  --font-size-xl: 1.5rem; /* 24px */
+
+  --font-size-h1: 2rem; /* 32px */
+  --font-size-h2: 1.75rem; /* 28px */
+  --font-size-h3: 1.5rem; /* 24px */
+  --font-size-h4: 1.25rem; /* 20px */
+  --font-size-h5: 1.125rem; /* 18px */
+  --font-size-h6: 1rem; /* 16px */
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-medium-semibold: 550;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --font-style-normal: normal;
+  --font-style-italic: italic;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+
+  --font-line-height-xs: 1.4;
+  --font-line-height-sm: 1.4;
+  --font-line-height-base: 1.5;
+  --font-line-height-md: 1.5;
+  --font-line-height-lg: 1.6;
+  --font-line-height-xl: 1.6;
+
+  /* Motion */
+  --transition-fast: 150ms ease;
+  --transition-normal: 250ms ease;
+}

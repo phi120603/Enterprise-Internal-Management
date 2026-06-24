@@ -1,0 +1,23 @@
+.grid {
+  display: grid;
+  gap: var(--space-md);
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.metricCard {
+  background: var(--ui-input-bg);
+  border: none;
+  border-radius: var(--ui-card-radius);
+  box-shadow: 6px 3px var(--ui-shadow-2xl);
+  padding: var(--space-md);
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.metricLabel {
+  text-transform: uppercase;
+}
+
+.metricValue {
+  line-height: 1.2;
+}

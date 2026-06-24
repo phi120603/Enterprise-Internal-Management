@@ -1,0 +1,23 @@
+.content {
+  min-width: var(--layout-filter-dropdown-content-size);
+  padding: var(--space-md);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.itemsViewport {
+  max-height: var(--layout-filter-dropdown-content-max-height);
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  overscroll-behavior: contain;
+  padding-right: var(--space-xs);
+}
+
+.itemsGrid {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--space-lg);
+  row-gap: var(--space-xs);
+}

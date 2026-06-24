@@ -1,0 +1,9 @@
+.bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  background: var(--ui-primary);
+  transition: width var(--transition-fast);
+  z-index: var(--z-loading-bar);
+}

@@ -1,0 +1,30 @@
+.actionWrapper {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.actions {
+  display: flex;
+  gap: var(--space-sm);
+  align-items: center;
+}
+
+.hasError {
+  color: var(--ui-danger);
+}
+
+.errorText {
+  color: var(--ui-danger);
+  text-align: right;
+}
+
+.confirmContent {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.confirmActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}

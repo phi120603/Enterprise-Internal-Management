@@ -1,0 +1,30 @@
+.dragHandle {
+  cursor: grab;
+  user-select: none;
+}
+
+.dragHandle:not(:disabled):not(.loading):hover {
+  background-color: var(--ui-sort-handle-hover-bg);
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+/* prevent icon shrinking */
+.dragHandle svg {
+  pointer-events: none;
+}
+
+.buttonIcon {
+  width: var(--layout-button-icon-size);
+  height: var(--layout-button-icon-size);
+}
+
+.dragHandle {
+  color: var(--ui-sort-handle-icon);
+}
+
+.disabledDragHandle {
+  color: var(--ui-sort-handle-icon-disabled);
+}

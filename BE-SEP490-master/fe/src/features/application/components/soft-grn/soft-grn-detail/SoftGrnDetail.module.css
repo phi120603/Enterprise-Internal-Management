@@ -1,0 +1,6 @@
+.recordActionSection {
+  grid-column: 1 / -1;
+  margin-top: calc(-1 * var(--space-sm));
+  display: flex;
+  justify-content: flex-start;
+}

@@ -1,0 +1,9 @@
+.form {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.submitSection {
+  display: flex;
+  justify-content: flex-end;
+}

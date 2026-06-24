@@ -1,0 +1,261 @@
+:root {
+  /* Navbar */
+  --layout-navbar-height: 96px;
+  --layout-navbar-logo-height: 72px;
+  --layout-navbar-logo-max-width: 180px;
+  --layout-navbar-icon-size: 48px;
+
+  /* Navbar — small screen (below-md) */
+  --layout-navbar-height-sm: 64px;
+  --layout-navbar-logo-height-sm: 48px;
+  --layout-navbar-icon-size-sm: 36px;
+
+  /* Navbar — extra small screen (below-xs) */
+  --layout-navbar-height-xs: 56px;
+  --layout-navbar-logo-height-xs: 40px;
+  --layout-navbar-icon-size-xs: 30px;
+
+  --layout-notification-dropdown-width: 480px;
+  --layout-notification-dropdown-max-width: calc(100vw - var(--space-md) * 2);
+  --layout-notification-dropdown-max-height: calc(
+    100vh - var(--layout-navbar-height) - 320px
+  );
+  --layout-notification-badge-size: 22px;
+  --layout-notification-badge-font-size: 11px;
+  --layout-notification-badge-offset-top: -4px;
+  --layout-profile-dropdown-offset: var(--space-sm);
+  --layout-profile-dropdown-min-width: 280px;
+  --layout-profile-dropdown-max-width: calc(100vw - var(--space-md) * 2);
+  --layout-profile-avatar-size: 48px;
+  --layout-profile-avatar-header-size: 64px;
+  --layout-profile-icon-size: 20px;
+
+  --layout-sidebar-width: 300px;
+  --layout-sidebar-width-xl: 280px;
+  --layout-sidebar-width-lg: 260px;
+
+  --layout-sidebar-list-margin-top: calc(var(--layout-navbar-height));
+  --layout-sidebar-label-icon-size: 24px;
+  --layout-sidebar-collapse-icon-size: 20px;
+  --layout-sidebar-close-icon-size: 20px;
+
+  --layout-filter-dropdown-content-size: 340px;
+  --layout-sort-dropdown-content-size: 280px;
+  --layout-filter-dropdown-content-max-height: min(70vh, 440px);
+  --layout-sort-dropdown-content-max-height: min(70vh, 440px);
+
+  --layout-login-area-margin: 10vh;
+  --layout-auth-logo-height: 180px;
+  --layout-auth-logo-max-width: 560px;
+  --layout-auth-theme-icon-size: 56px;
+  --layout-auth-area-width: 50vw;
+
+  --layout-forgot-password-area-margin: 20vh;
+
+  --layout-navigate-back-icon-size: 16px;
+  --layout-button-icon-size: 24px;
+  --layout-pagination-icon-size: 32px;
+  --layout-modal-close-icon-size: 32px;
+  --layout-date-picker-trigger-icon-size: 20px;
+  --layout-scroll-button-size: 48px;
+  --layout-scroll-button-icon-size: 24px;
+
+  /* Table of Contents */
+  --layout-toc-dropdown-width: 280px;
+  --layout-toc-dropdown-max-height: min(65vh, 520px);
+  --layout-toc-button-top: calc(var(--layout-navbar-height) + var(--space-xl));
+
+  /* Modal */
+  --layout-modal-max-width-sm: 480px;
+  --layout-modal-max-width-md: 800px;
+  --layout-modal-max-width-lg: 1040px;
+  --layout-modal-max-width-xl: 1280px;
+  --layout-modal-max-height: 85vh;
+
+  /* Form */
+  --layout-form-gap-2xs: var(--space-2xs);
+  --layout-form-gap-xs: var(--space-xs);
+  --layout-form-gap-sm: var(--space-sm);
+  --layout-form-gap-md: var(--space-md);
+  --layout-form-gap-lg: var(--space-lg);
+  --layout-form-gap-xl: var(--space-xl);
+  --layout-form-gap-xxl: var(--space-2xl);
+
+  /* Control Heights */
+  --layout-control-height-xs: 28px;
+  --layout-control-height-sm: 32px;
+  --layout-control-height-base: 40px;
+  --layout-control-height-md: 44px;
+  --layout-control-height-lg: 48px;
+  --layout-control-height-xl: 56px;
+
+  /* Checkbox */
+  --layout-checkbox-size: 16px;
+  --layout-checkbox-border-width: 2px;
+
+  /* Checkmark geometry */
+  --layout-checkbox-check-left: 4px;
+  --layout-checkbox-check-top: 1px;
+  --layout-checkbox-check-width: 4px;
+  --layout-checkbox-check-height: 8px;
+  --layout-checkbox-check-border-width: 2px;
+
+  /* Content Layout */
+  --layout-content-list-indent: 1.5em;
+  --layout-content-list-margin-y: var(--space-md);
+  --layout-content-list-item-gap: var(--space-xs);
+
+  /* Loading */
+  --layout-loading-compact-min-height: 12rem;
+
+  /* List (rich text) */
+  --layout-list-indent: var(--layout-content-list-indent);
+  --layout-list-margin-y: var(--layout-content-list-margin-y);
+  --layout-list-item-gap: var(--layout-content-list-item-gap);
+
+  /* Rich Textarea */
+  --layout-rich-textarea-gap: var(--space-xs);
+  --layout-rich-textarea-padding-y: var(--space-sm);
+  --layout-rich-textarea-padding-x: var(--space-md);
+  --layout-rich-textarea-min-height: 120px;
+  --layout-rich-textarea-max-height: 360px;
+  --layout-rich-textarea-radius: var(--radius-md);
+
+  --layout-rich-toolbar-gap: var(--space-xs);
+  --layout-rich-toolbar-group-gap: var(--space-sm);
+  --layout-rich-toolbar-group-spacing: var(--space-sm);
+  --layout-rich-toolbar-button-min-width: 34px;
+  --layout-rich-toolbar-button-icon-size: 16px;
+  --layout-rich-toolbar-heading-menu-min-width: 220px;
+  --layout-rich-toolbar-padding: var(--space-xs);
+  --layout-rich-toolbar-radius: var(--radius-sm);
+
+  --layout-rich-counter-size: var(--font-size-xs);
+
+  /* Input */
+  --layout-input-padding-y: var(--space-sm);
+  --layout-input-padding-x: var(--space-md);
+  --layout-input-radius: var(--radius-md);
+  --layout-input-border-width: 1px;
+  --layout-input-focus-ring-width: 2px;
+
+  /* Select */
+  --layout-select-height-sm: var(--layout-control-height-sm);
+  --layout-select-height-md: var(--layout-control-height-base);
+  --layout-select-height-lg: var(--layout-control-height-lg);
+  --layout-select-padding-x: var(--layout-input-padding-x);
+  --layout-select-radius: var(--layout-input-radius);
+  --layout-select-menu-radius: var(--radius-lg);
+  --layout-select-option-padding-y: var(--space-sm);
+  --layout-select-option-padding-x: var(--space-md);
+  --layout-select-multi-radius: var(--radius-sm);
+
+  /* Button */
+  --layout-button-height-sm: 32px;
+  --layout-button-height-md: 40px;
+  --layout-button-height-lg: 50px;
+  --layout-button-space-sm: 12px;
+  --layout-button-space-md: 24px;
+  --layout-button-space-lg: 36px;
+  --layout-button-space-xl: 48px;
+  --layout-button-space-y-fit: 8px;
+
+  /* Table */
+  --layout-table-radius: var(--radius-lg);
+
+  /* Sub-list */
+  --layout-sub-list-gap: 0.75rem; /* 12px */
+  --layout-sub-list-preview-item-padding: var(--space-xs) var(--space-sm);
+  --layout-sub-list-preview-item-radius: var(--radius-xs);
+
+  /* Accordion */
+  --layout-accordion-arrow-size: var(--layout-date-picker-trigger-icon-size);
+
+  /* Calendar */
+  --layout-calendar-day-size: 36px;
+  --layout-calendar-nav-size: 32px;
+  --layout-calendar-gap: var(--space-xs);
+
+  /* Form */
+  --layout-form-field-label-width: 240px;
+}
+
+@media (--below-xl) {
+  :root {
+    --layout-form-field-label-width: 200px;
+  }
+}
+
+@media (--below-lg) {
+  :root {
+    --layout-form-field-label-width: 160px;
+    --layout-button-space-sm: 10px;
+    --layout-button-space-md: 20px;
+    --layout-button-space-lg: 30px;
+    --layout-button-space-xl: 40px;
+  }
+}
+
+@media (--below-md), (--below-h-sm) {
+  :root {
+    --layout-auth-logo-height: 140px;
+    --layout-auth-logo-max-width: 440px;
+    --layout-form-field-label-width: 120px;
+    --layout-button-space-sm: 8px;
+    --layout-button-space-md: 16px;
+    --layout-button-space-lg: 24px;
+    --layout-button-space-xl: 32px;
+
+    --layout-notification-badge-size: 18px;
+    --layout-notification-badge-font-size: 10px;
+    --layout-notification-badge-offset-top: -4px;
+
+    --layout-filter-dropdown-content-max-height: min(65vh, 380px);
+    --layout-sort-dropdown-content-max-height: min(65vh, 380px);
+    --layout-toc-dropdown-max-height: min(60vh, 380px);
+    --layout-toc-button-top: calc(
+      var(--layout-navbar-height-sm) + var(--space-xl)
+    );
+  }
+}
+
+@media (--below-sm), (--below-h-sm) {
+  :root {
+    --layout-auth-logo-height: 110px;
+    --layout-auth-logo-max-width: 360px;
+    --layout-button-space-sm: 6px;
+    --layout-button-space-md: 12px;
+    --layout-button-space-lg: 18px;
+    --layout-button-space-xl: 24px;
+
+    --layout-filter-dropdown-content-max-height: min(60vh, 320px);
+    --layout-sort-dropdown-content-max-height: min(60vh, 320px);
+  }
+}
+
+@media (--below-xs), (--below-h-xs) {
+  :root {
+    --layout-auth-logo-height: 80px;
+    --layout-auth-logo-max-width: 280px;
+
+    --layout-filter-dropdown-content-max-height: min(55vh, 260px);
+    --layout-sort-dropdown-content-max-height: min(55vh, 260px);
+  }
+}
+
+@media (--below-h-sm) {
+  :root {
+    /* On landscape phone the viewport is too short for the default calc (100vh - navbar - 320px).
+       Use a direct percentage of viewport height minus the compact navbar height instead. */
+    --layout-notification-dropdown-max-height: calc(
+      100vh - var(--layout-navbar-height-sm) - var(--space-md)
+    );
+
+    /* Compact loading states are too tall for a short landscape viewport */
+    --layout-loading-compact-min-height: 5rem;
+
+    /* Scroll buttons sit lower on landscape to avoid eating into the content area */
+    --layout-scroll-button-size: 36px;
+    --layout-scroll-button-icon-size: 18px;
+  }
+}

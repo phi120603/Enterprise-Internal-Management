@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Plan Tracking</title>
+
+    <style>
+        body {
+            font-family: Consolas, monospace;
+            background: #1e1e1e;
+            color: #ffffff;
+            padding: 20px;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            background: #007bff;
+            border: none;
+            color: white;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .line {
+            border-top: 1px dashed #888;
+            margin: 15px 0;
+        }
+
+        .phase {
+            margin-top: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td {
+            border: 1px solid #555;
+            padding: 6px;
+        }
+
+        th {
+            background: #333;
+        }
+
+        .execution {
+            background: #2a2a2a;
+        }
+
+        .progress-bar {
+            width: 150px;
+            height: 8px;
+            background: #444;
+            border-radius: 4px;
+            overflow: hidden;
+            display: inline-block;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: #4caf50;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>PLAN: <span th:text="${plan.planName}"></span></h2>
+
+<div>
+    Status: <span th:text="${plan.planStatus}"></span>
+</div>
+
+<div>
+    Progress:
+    <span th:text="${#numbers.formatDecimal(planProgress * 100,1,2)} + '%'"></span>
+
+    <div class="progress-bar">
+        <div class="progress-fill"
+             th:style="|width:${planProgress * 100}%|"></div>
+    </div>
+</div>
+
+<div class="line"></div>
+
+<!-- PHASE -->
+<div th:each="phase : ${phases}" class="phase">
+
+    <h3>
+        Phase: <span th:text="${phase.phaseName}"></span>
+        | Progress:
+        <span th:text="${#numbers.formatDecimal(phaseProgressMap[phase.id]*100,1,2)} + '%'"></span>
+        | Status: <span th:text="${phase.phaseStatus}"></span>
+    </h3>
+
+    <div class="progress-bar">
+        <div class="progress-fill"
+             th:style="|width:${phaseProgressMap[phase.id] * 100}%|"></div>
+    </div>
+
+    <div class="line"></div>
+
+    <!-- TASK TABLE -->
+    <table>
+        <thead>
+        <tr>
+            <th>#</th>
+            <th>Task</th>
+            <th>Type</th>
+            <th>Planned</th>
+            <th>Actual</th>
+            <th>Productivity</th>
+            <th>PV</th>
+            <th>EV</th>
+            <th>Progress</th>
+            <th>Status</th>
+        </tr>
+        </thead>
+
+        <tbody>
+        <th:block th:each="task, stat : ${phase.tasks}">
+
+            <tr>
+                <td th:text="${stat.count}"></td>
+                <td th:text="${task.taskName}"></td>
+                <td th:text="${task.taskType}"></td>
+
+                <!-- Planned -->
+                <td>
+                    <span th:if="${task.plannedQuantity != null}">
+                        <span th:text="${task.plannedQuantity}"></span>
+                    </span>
+                    <span th:if="${task.plannedQuantity == null}">
+                        <span th:text="${task.plannedValue}"></span> h
+                    </span>
+                </td>
+
+                <!-- Actual -->
+                <td>
+                    <span th:if="${task.actualQuantity != null}">
+                        <span th:text="${task.actualQuantity}"></span>
+                    </span>
+                    <span th:if="${task.actualQuantity == null}">
+                        <span th:text="${task.actualValue}"></span> h
+                    </span>
+                </td>
+
+                <!-- Productivity -->
+                <td>
+                    <span th:if="${task.productivitySnapshot != null}">
+                        <span th:text="${task.productivitySnapshot}"></span>/day
+                    </span>
+                </td>
+
+                <!-- PV -->
+                <td th:text="${taskPVMap[task.id]}"></td>
+
+                <!-- EV -->
+                <td th:text="${taskEVMap[task.id]}"></td>
+
+                <!-- Progress -->
+                <td>
+                    <span th:text="${#numbers.formatDecimal(taskProgressMap[task.id]*100,1,2)} + '%'"></span>
+                    <div class="progress-bar">
+                        <div class="progress-fill"
+                             th:style="|width:${taskProgressMap[task.id] * 100}%|"></div>
+                    </div>
+                </td>
+
+                <td th:text="${task.taskStatus}"></td>
+            </tr>
+
+            <!-- EXECUTION -->
+            <tr>
+                <td colspan="10">
+
+                    <table th:if="${task.executions != null}">
+                        <thead>
+                        <tr>
+                            <th>#</th>
+                            <th>Name</th>
+                            <th>Status</th>
+                            <th>Actual</th>
+                            <th>Start</th>
+                            <th>End</th>
+                        </tr>
+                        </thead>
+
+                        <tbody>
+                        <tr th:each="ex, exStat : ${task.executions}" class="execution">
+                            <td th:text="${exStat.count}"></td>
+                            <td th:text="${ex.executionName}"></td>
+                            <td th:text="${ex.status}"></td>
+
+                            <td>
+                                <span th:if="${ex.actualQuantity != null}">
+                                    <span th:text="${ex.actualQuantity}"></span>
+                                </span>
+                                <span th:if="${ex.actualQuantity == null}">
+                                    <span th:text="${ex.actualValue}"></span> h
+                                </span>
+                            </td>
+
+                            <td th:text="${ex.actualStartDate}"></td>
+                            <td th:text="${ex.actualDueDate}"></td>
+                        </tr>
+                        </tbody>
+                    </table>
+
+                </td>
+            </tr>
+
+        </th:block>
+        </tbody>
+    </table>
+
+</div>
+
+</body>
+</html>

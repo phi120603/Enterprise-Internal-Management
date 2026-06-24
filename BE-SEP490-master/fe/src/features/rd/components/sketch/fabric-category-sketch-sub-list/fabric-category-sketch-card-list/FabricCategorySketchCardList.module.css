@@ -1,0 +1,18 @@
+.cardActions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--ui-card-action-gap);
+  align-items: flex-end;
+}
+
+.errorList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  align-items: flex-end;
+}
+
+.actionButtons {
+  display: flex;
+  gap: var(--space-sm);
+}

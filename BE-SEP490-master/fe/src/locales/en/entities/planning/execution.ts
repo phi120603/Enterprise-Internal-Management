@@ -1,0 +1,45 @@
+export const execution = {
+  pages: {
+    list: "Execution management",
+    detail: "Execution detail",
+    create: "Create new execution",
+    update: "Update execution",
+  },
+  headings: {
+    list: "Executions",
+  },
+  labels: {
+    name: "Execution name",
+    createdTime: "Created date",
+    progress: "Progress",
+    taskProgress: "Task progress",
+    taskStartDate: "Task start date",
+    taskDueDate: "Task due date",
+    startDate: "Start date",
+    dueDate: "Due date",
+    note: "Note",
+    assignee: "Assignee",
+  },
+  errors: {
+    invalidId: "Invalid execution ID",
+    notFound: "Execution not found",
+    emptyList: "No executions found",
+    invalidName: "Execution name is invalid.",
+    duplicateName: "Execution name already exists.",
+    invalidData: "Execution data is invalid.",
+    notFoundDetail: "The requested execution could not be found.",
+    modifiedByOther: "The execution was modified by someone else.",
+    createFailed: "Failed to create the execution.",
+    updateFailed: "Failed to update the execution.",
+    loadListFailed: "Failed to load the execution list.",
+    loadDetailFailed: "Failed to load execution details.",
+    exportFailed: "Failed to export the execution list.",
+    progressCannotDecrease: "Progress cannot be decreased.",
+    taskCompletedNoExecution:
+      "This task is already completed and cannot be updated.",
+    startBeforeTaskStart:
+      "Execution start date cannot be earlier than task start date.",
+    invalidProgressRange: "Progress must be between 0 and 100%.",
+    invalidDateRange: "Start date must be before or equal to due date.",
+  },
+} as const;

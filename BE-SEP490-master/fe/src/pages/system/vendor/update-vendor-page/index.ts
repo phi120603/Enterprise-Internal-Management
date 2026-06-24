@@ -1,0 +1,2 @@
+﻿export { UpdateVendorPage } from "./UpdateVendorPage";
+

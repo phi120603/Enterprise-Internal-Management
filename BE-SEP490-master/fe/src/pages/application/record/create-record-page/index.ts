@@ -1,0 +1,1 @@
+export { CreateRecordPage } from "./CreateRecordPage";

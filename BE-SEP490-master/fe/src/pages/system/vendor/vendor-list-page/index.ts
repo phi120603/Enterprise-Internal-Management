@@ -1,0 +1,2 @@
+﻿export { VendorListPage } from "./VendorListPage";
+

@@ -1,0 +1,1 @@
+export { useUpdatePermissionMutation } from "./useUpdatePermissionMutation";

@@ -1,0 +1,18 @@
+.wrapper {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.span2 {
+  grid-column: span 2;
+}
+
+@media (--below-xs) {
+  .span2 {
+    grid-column: span 1;
+  }
+}
+
+.fullWidth {
+  width: 100%;
+}

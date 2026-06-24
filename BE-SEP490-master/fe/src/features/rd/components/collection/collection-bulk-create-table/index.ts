@@ -1,0 +1,1 @@
+export { CollectionBulkCreateTable } from "./CollectionBulkCreateTable";

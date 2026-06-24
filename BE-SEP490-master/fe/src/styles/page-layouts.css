@@ -1,0 +1,118 @@
+/* Shared layout patterns */
+
+.pageContent {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.form {
+  display: grid;
+  gap: var(--space-lg);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leftHeaderSection {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.rightHeaderSection {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.mainActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-md);
+}
+
+.submitSection {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.tableContainer {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.paginationSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.secondaryActions {
+  display: flex;
+  gap: var(--space-md);
+}
+
+.xsActionRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.xsActionsLeft {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.xsActionsRight {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.tableActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-md);
+}
+
+@media (--below-2xl) {
+  .mainActions {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+}
+
+@media (--below-xs), (--below-h-sm) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+  }
+
+  .rightHeaderSection {
+    width: 100%;
+  }
+
+  .xsActionRow {
+    width: 100%;
+  }
+
+  .xsActionsRight {
+    margin-left: auto;
+  }
+
+  .mainActions {
+    width: auto;
+    justify-content: flex-end;
+  }
+
+  .mainActions > * {
+    width: auto;
+  }
+}

@@ -1,0 +1,1 @@
+export { QcItemCard } from "./QcItemCard";

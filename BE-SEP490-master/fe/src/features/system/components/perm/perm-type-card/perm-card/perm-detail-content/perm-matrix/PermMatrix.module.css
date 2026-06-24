@@ -1,0 +1,7 @@
+.deptHeader {
+  min-width: 160px;
+}
+
+.deptCell {
+  white-space: nowrap;
+}

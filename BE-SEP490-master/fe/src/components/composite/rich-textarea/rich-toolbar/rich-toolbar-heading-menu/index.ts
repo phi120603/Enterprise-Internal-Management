@@ -1,0 +1,1 @@
+export { RichToolbarHeadingMenu } from "./RichToolbarHeadingMenu";

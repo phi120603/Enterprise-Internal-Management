@@ -1,0 +1,21 @@
+@import "@/styles/page-layouts.css";
+
+.replacementOrder-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  min-width: 0;
+}
+
+.itemsSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.submitSection {
+  display: flex;
+  justify-content: flex-end;
+}
+

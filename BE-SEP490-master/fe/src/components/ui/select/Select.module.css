@@ -1,0 +1,69 @@
+.wrapper {
+  display: inline-block;
+  width: 100%;
+}
+
+.select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.875rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--ui-border);
+  background-color: var(--ui-bg);
+  color: var(--ui-text);
+  transition:
+    border-color 0.2s var(--transition-fast),
+    box-shadow 0.2s var(--transition-fast);
+  outline: none;
+  cursor: pointer;
+}
+
+/* Focus */
+.select:focus {
+  box-shadow: 0 0 0 2px var(--ui-primary-soft);
+}
+
+/* Disabled */
+.select:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Variants */
+
+.variant_primary {
+  border-color: var(--ui-primary);
+}
+
+.variant_primary:focus {
+  border-color: var(--ui-primary);
+  box-shadow: 0 0 0 2px var(--ui-primary-soft);
+}
+
+.variant_success {
+  border-color: var(--ui-success);
+}
+
+.variant_success:focus {
+  border-color: var(--ui-success);
+  box-shadow: 0 0 0 2px var(--ui-success-soft);
+}
+
+.variant_danger {
+  border-color: var(--ui-danger);
+}
+
+.variant_danger:focus {
+  border-color: var(--ui-danger);
+  box-shadow: 0 0 0 2px var(--ui-danger-soft);
+}
+
+.variant_ghost {
+  background-color: transparent;
+  border-color: transparent;
+}
+
+.variant_ghost:focus {
+  border-color: var(--ui-primary);
+  box-shadow: 0 0 0 2px var(--ui-primary-soft);
+}

@@ -1,0 +1,6 @@
+.dateFilter {
+  display: grid;
+  gap: var(--space-sm);
+  min-width: 0;
+  width: 100%;
+}

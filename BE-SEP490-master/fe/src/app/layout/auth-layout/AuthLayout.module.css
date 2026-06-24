@@ -1,0 +1,17 @@
+.authLayout {
+  display: grid;
+  grid-template-areas: "stack";
+
+  height: 100vh;
+  overflow: hidden;
+}
+
+.backgroundWave {
+  grid-area: stack;
+  align-self: end;
+  justify-self: stretch;
+}
+
+.mainArea {
+  grid-area: stack;
+}

@@ -1,0 +1,13 @@
+{
+  "cleanUrls": true,
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://your-backend-service.onrender.com/api/:path*"
+    },
+    {
+      "source": "/((?!api/|assets/|public/|favicon.ico|manifest.json).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+export { PermTypeCard } from "./PermTypeCard";

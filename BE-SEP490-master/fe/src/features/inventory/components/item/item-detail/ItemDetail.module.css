@@ -1,0 +1,4 @@
+.sampleAccordionContent {
+  display: grid;
+  gap: var(--space-lg);
+}

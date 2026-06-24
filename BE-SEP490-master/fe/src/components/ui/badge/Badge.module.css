@@ -1,0 +1,67 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-tight);
+
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+
+  transition: var(--transition-fast);
+}
+
+/* ------------------ */
+/* Sizes */
+/* ------------------ */
+
+.size_sm {
+  font-size: var(--font-size-xs);
+  padding: 0 var(--space-xs);
+  min-height: var(--layout-control-height-xs);
+}
+
+.size_md {
+  font-size: var(--font-size-sm);
+  padding: 0 var(--space-sm);
+  min-height: var(--layout-control-height-sm);
+}
+
+/* Circle mode (notification count) */
+.circle {
+  padding: 0;
+  width: var(--layout-control-height-xs);
+  height: var(--layout-control-height-xs);
+  border-radius: var(--radius-full);
+}
+
+/* ------------------ */
+/* Variants */
+/* ------------------ */
+
+.variant_default {
+  background: var(--ui-surface-muted);
+  color: var(--ui-text);
+}
+
+.variant_primary {
+  background: var(--ui-primary);
+  color: var(--ui-text-on-primary);
+}
+
+.variant_success {
+  background: var(--ui-success);
+  color: var(--ui-text-on-success);
+}
+
+.variant_warning {
+  background: var(--ui-warning);
+  color: var(--ui-text-on-warning);
+}
+
+.variant_danger {
+  background: var(--ui-danger);
+  color: var(--ui-text-on-danger);
+}

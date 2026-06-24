@@ -1,0 +1,111 @@
+.sidebar {
+  width: var(--layout-sidebar-width);
+  height: 100%;
+
+  display: grid;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  background: var(--ui-sidebar-bg);
+  color: var(--ui-sidebar-text);
+}
+
+.sidebarList {
+  margin-top: var(--layout-sidebar-list-margin-top);
+}
+
+.closeButtonWrapper {
+  display: none;
+}
+
+.closeIcon {
+  width: var(--layout-sidebar-close-icon-size);
+  height: var(--layout-sidebar-close-icon-size);
+  color: var(--ui-sidebar-close-icon);
+}
+
+.closeButtonWrapper button:not(:disabled):not(.loading):not(.button):hover {
+  background: var(--ui-sidebar-hover);
+  color: var(--ui-sidebar-active-text);
+}
+
+.closeButtonWrapper button:not(:disabled):not(.loading):not(.button):hover svg {
+  color: var(--ui-sidebar-icon-active);
+}
+
+/* =========================================
+   Responsive sidebar width
+   ========================================= */
+@media (--below-xl) {
+  .sidebar {
+    width: var(--layout-sidebar-width-xl);
+  }
+}
+
+@media (--below-lg) {
+  .sidebar {
+    width: var(--layout-sidebar-width-lg);
+  }
+}
+
+@media (--below-md), (--below-h-sm) {
+  .sidebar {
+    width: var(--layout-sidebar-width);
+  }
+
+  .sidebarList {
+    margin-top: 0;
+  }
+
+  .closeButtonWrapper {
+    display: flex;
+    justify-content: flex-end;
+    padding: 0.75rem 1rem 0.25rem;
+    align-self: start;
+  }
+}
+
+/* =========================================
+   Mobile overlay backdrop
+   ========================================= */
+.overlay {
+  display: none;
+}
+
+/* =========================================
+   Responsive (mobile: below md = 768px)
+   ========================================= */
+@media (--below-md), (--below-h-sm) {
+  .overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+    z-index: 150;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease;
+  }
+
+  .overlayVisible {
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 160;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease;
+    box-shadow: var(--ui-shadow-navbar);
+    grid-template-rows: auto 1fr;
+    align-content: start;
+  }
+
+  .sidebarOpen {
+    transform: translateX(0);
+  }
+}

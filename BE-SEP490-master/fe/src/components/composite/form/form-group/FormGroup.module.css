@@ -1,0 +1,46 @@
+.formGroup {
+  display: flex;
+}
+
+.vertical {
+  flex-direction: column;
+}
+
+.horizontal {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+/* Gap Scale using layout tokens */
+
+.gap2xs {
+  gap: var(--layout-form-gap-2xs);
+}
+
+.gapXs {
+  gap: var(--layout-form-gap-xs);
+}
+
+.gapSm {
+  gap: var(--layout-form-gap-sm);
+}
+
+.gapMd {
+  gap: var(--layout-form-gap-md);
+}
+
+.gapLg {
+  gap: var(--layout-form-gap-lg);
+}
+
+.gapXl {
+  gap: var(--layout-form-gap-xl);
+}
+
+.gapXxl {
+  gap: var(--layout-form-gap-xxl);
+}
+
+.full {
+  width: 100%;
+}

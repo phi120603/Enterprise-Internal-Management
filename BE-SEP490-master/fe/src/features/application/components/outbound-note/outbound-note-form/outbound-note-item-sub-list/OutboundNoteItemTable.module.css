@@ -1,0 +1,44 @@
+@import "@/styles/page-layouts.css";
+
+.tableContainer {
+  overflow-x: auto;
+}
+
+.removeButton {
+  flex-shrink: 0;
+}
+
+.cellWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--ui-table-cell-wrapper-padding);
+}
+
+.itemInfoBlock {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.itemInfoRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs, 2px);
+}
+
+.cellInput {
+  width: 100%;
+}
+
+.confirmContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.confirmActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}

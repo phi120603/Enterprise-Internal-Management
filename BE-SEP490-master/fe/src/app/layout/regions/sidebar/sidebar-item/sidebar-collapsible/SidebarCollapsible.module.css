@@ -1,0 +1,8 @@
+.content {
+  width: 100%;
+}
+
+.arrow {
+  width: var(--layout-date-picker-trigger-icon-size);
+  height: var(--layout-date-picker-trigger-icon-size);
+}

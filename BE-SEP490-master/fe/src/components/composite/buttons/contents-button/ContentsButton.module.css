@@ -1,0 +1,14 @@
+.button.button {
+  height: var(--layout-scroll-button-size);
+  width: var(--layout-scroll-button-size);
+}
+
+.button.active {
+  filter: brightness(0.82);
+}
+
+.buttonIcon {
+  width: var(--layout-scroll-button-icon-size);
+  height: var(--layout-scroll-button-icon-size);
+  fill: var(--ui-button-icon);
+}

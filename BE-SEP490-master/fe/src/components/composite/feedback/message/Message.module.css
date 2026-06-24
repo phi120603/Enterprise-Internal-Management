@@ -1,0 +1,23 @@
+.message {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  margin-top: 4px;
+  color: inherit;
+}
+
+/* Variants */
+.helper {
+  color: var(--ui-text-muted);
+}
+
+.error {
+  color: var(--ui-danger);
+}
+
+.success {
+  color: var(--ui-success);
+}
+
+.warning {
+  color: var(--ui-warning);
+}

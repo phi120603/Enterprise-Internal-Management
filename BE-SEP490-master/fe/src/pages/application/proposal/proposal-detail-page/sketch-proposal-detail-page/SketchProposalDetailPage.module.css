@@ -1,0 +1,26 @@
+.header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: var(--space-md);
+}
+
+.rightHeaderSection {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.mainActions {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.xsActionRow {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.xsActionsRight {
+  display: flex;
+  gap: var(--space-sm);
+}

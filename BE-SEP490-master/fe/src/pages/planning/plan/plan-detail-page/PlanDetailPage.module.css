@@ -1,0 +1,26 @@
+@import "@/styles/page-layouts.css";
+
+.tocAction {
+  position: fixed;
+  top: var(--layout-toc-button-top);
+  right: var(--space-xl);
+  z-index: 10;
+}
+
+@media (--below-md), (--below-h-sm) {
+  .tocAction {
+    right: var(--space-md);
+  }
+}
+
+.phaseList {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.buttonIcon {
+  width: var(--layout-button-icon-size);
+  height: var(--layout-button-icon-size);
+  fill: var(--ui-button-icon);
+  margin-inline-end: var(--space-sm);
+}

@@ -1,0 +1,1 @@
+export { RichToolbarHighlightMenu } from "./RichToolbarHighlightMenu";

@@ -1,0 +1,19 @@
+.field {
+  display: grid;
+  align-self: start;
+  gap: var(--space-2xs);
+}
+
+.span2 {
+  grid-column: span 2;
+}
+
+@media (--below-xs) {
+  .span2 {
+    grid-column: span 1;
+  }
+}
+
+.rawValue {
+  width: 100%;
+}

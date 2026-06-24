@@ -1,0 +1,1 @@
+export { UpdateFabricPage } from "./UpdateFabricPage";

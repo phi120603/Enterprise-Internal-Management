@@ -1,0 +1,32 @@
+.menuButton {
+  color: var(--ui-text);
+}
+
+.icon {
+  width: var(--layout-navbar-icon-size);
+  height: var(--layout-navbar-icon-size);
+}
+
+@media (--below-md), (--below-h-sm) {
+  .menuButton {
+    width: var(--layout-navbar-icon-size-sm);
+    height: var(--layout-navbar-icon-size-sm);
+  }
+
+  .icon {
+    width: var(--layout-navbar-icon-size-sm);
+    height: var(--layout-navbar-icon-size-sm);
+  }
+}
+
+@media (--below-xs), (--below-h-xs) {
+  .menuButton {
+    width: var(--layout-navbar-icon-size-xs);
+    height: var(--layout-navbar-icon-size-xs);
+  }
+
+  .icon {
+    width: var(--layout-navbar-icon-size-xs);
+    height: var(--layout-navbar-icon-size-xs);
+  }
+}

@@ -1,0 +1,1 @@
+export { ProfileUpdateCard } from "./ProfileUpdateCard";

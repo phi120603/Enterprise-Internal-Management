@@ -1,0 +1,54 @@
+.toolbar {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: var(--layout-rich-toolbar-group-gap);
+  padding: var(--layout-rich-toolbar-padding);
+  min-width: fit-content;
+  overflow-x: auto;
+
+  border: 1px solid var(--ui-rich-toolbar-border);
+  border-radius: var(--layout-rich-toolbar-radius);
+  background: var(--ui-rich-toolbar-bg);
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  gap: var(--layout-rich-toolbar-gap);
+  flex-shrink: 0;
+}
+
+.groupUnit {
+  display: flex;
+  align-items: stretch;
+  gap: var(--layout-rich-toolbar-group-gap);
+  flex-shrink: 0;
+}
+
+.wrap {
+  flex-wrap: wrap;
+  min-width: unset;
+  overflow-x: unset;
+  align-items: flex-start;
+  align-content: flex-start;
+  row-gap: var(--layout-rich-toolbar-gap);
+}
+
+.wrap .group + .group {
+  margin-left: 0;
+  padding-left: 0;
+  border-left: none;
+}
+
+.groupEnd {
+  display: flex;
+  align-items: center;
+  gap: var(--layout-rich-toolbar-gap);
+  flex-shrink: 0;
+  margin-left: auto;
+}
+
+.dividerHidden {
+  visibility: hidden;
+}

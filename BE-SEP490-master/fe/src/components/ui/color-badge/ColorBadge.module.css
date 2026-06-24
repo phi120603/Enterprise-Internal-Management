@@ -1,0 +1,67 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-tight);
+
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  color: var(--ui-text);
+
+  transition: var(--transition-fast);
+}
+
+.size_sm {
+  font-size: var(--font-size-xs);
+  padding: var(--space-2xs) var(--space-xs);
+  min-height: 22px;
+}
+
+.size_md {
+  font-size: var(--font-size-sm);
+  padding: var(--space-2xs) var(--space-sm);
+  min-height: 26px;
+}
+
+.variant_blueTag {
+  background: var(--ui-color-badge-blue-bg);
+}
+
+.variant_greenTag {
+  background: var(--ui-color-badge-green-bg);
+}
+
+.variant_tealTag {
+  background: var(--ui-color-badge-teal-bg);
+}
+
+.variant_purpleTag {
+  background: var(--ui-color-badge-purple-bg);
+}
+
+.variant_redTag {
+  background: var(--ui-color-badge-red-bg);
+}
+
+.variant_yellowTag {
+  background: var(--ui-color-badge-yellow-bg);
+}
+
+.variant_orangeTag {
+  background: var(--ui-color-badge-orange-bg);
+}
+
+.variant_magentaTag {
+  background: var(--ui-color-badge-magenta-bg);
+}
+
+.variant_limeTag {
+  background: var(--ui-color-badge-lime-bg);
+}
+
+.variant_greyTag {
+  background: var(--ui-color-badge-grey-bg);
+}

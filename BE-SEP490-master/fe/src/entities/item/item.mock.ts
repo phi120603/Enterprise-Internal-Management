@@ -1,0 +1,193 @@
+import { type ItemExportDomain } from "./item.export";
+import {
+  ITEM_CATEGORY,
+  ITEM_STATUS,
+  type ItemDetailDomain,
+  type ItemTableDomain,
+} from "./item.model";
+import { ITEM_CATEGORY_UI, ITEM_STATUS_UI } from "./item.ui";
+
+export const mockItemTable: ItemTableDomain[] = [
+  {
+    id: "item-001",
+    image: "",
+    code: "MAT-001",
+    name: "Cotton 40s",
+    skuCode: "SKU-MAT-001",
+    quantity: 1200,
+    sampleQuantity: 200,
+    weightedAverage: 45000,
+    warehouseId: "warehouse-001",
+    warehouseName: "Kho trung tam",
+    itemCategory: ITEM_CATEGORY.material,
+    itemStatus: ITEM_STATUS.active,
+    lastUpdated: "2026-04-10T08:30:00.000Z",
+  },
+  {
+    id: "item-002",
+    image: "",
+    code: "MAT-002",
+    name: "Vai linen trang",
+    skuCode: "SKU-MAT-002",
+    quantity: 850,
+    sampleQuantity: 100,
+    weightedAverage: 120000,
+    warehouseId: "warehouse-001",
+    warehouseName: "Kho trung tam",
+    itemCategory: ITEM_CATEGORY.material,
+    itemStatus: ITEM_STATUS.active,
+    lastUpdated: "2026-04-09T10:00:00.000Z",
+  },
+  {
+    id: "item-003",
+    image: "",
+    code: "MAT-003",
+    name: "Chi khau polyester",
+    skuCode: "SKU-MAT-003",
+    quantity: 5000,
+    sampleQuantity: 500,
+    weightedAverage: 8500,
+    warehouseId: "warehouse-001",
+    warehouseName: "Kho trung tam",
+    itemCategory: ITEM_CATEGORY.material,
+    itemStatus: ITEM_STATUS.inactive,
+    lastUpdated: "2026-04-08T07:00:00.000Z",
+  },
+  {
+    id: "item-004",
+    image: "",
+    code: "PRD-001",
+    name: "Ao polo basic",
+    skuCode: "SKU-PRD-001",
+    quantity: 300,
+    sampleQuantity: 50,
+    weightedAverage: 250000,
+    warehouseId: "warehouse-001",
+    warehouseName: "Kho trung tam",
+    itemCategory: ITEM_CATEGORY.product,
+    itemStatus: ITEM_STATUS.active,
+    lastUpdated: "2026-04-11T09:15:00.000Z",
+  },
+  {
+    id: "item-005",
+    image: "",
+    code: "PRD-002",
+    name: "Quan tay nam slim fit",
+    skuCode: "SKU-PRD-002",
+    quantity: 180,
+    sampleQuantity: 30,
+    weightedAverage: 380000,
+    warehouseId: "warehouse-001",
+    warehouseName: "Kho trung tam",
+    itemCategory: ITEM_CATEGORY.product,
+    itemStatus: ITEM_STATUS.active,
+    lastUpdated: "2026-04-12T08:00:00.000Z",
+  },
+  {
+    id: "item-006",
+    image: "",
+    code: "PRD-003",
+    name: "Vay midi hoa nho",
+    skuCode: "SKU-PRD-003",
+    quantity: 90,
+    sampleQuantity: 10,
+    weightedAverage: 195000,
+    warehouseId: "warehouse-002",
+    warehouseName: "Kho dong goi",
+    itemCategory: ITEM_CATEGORY.product,
+    itemStatus: ITEM_STATUS.discontinued,
+    lastUpdated: "2026-03-20T14:00:00.000Z",
+  },
+];
+
+export const mockItemDetail: ItemDetailDomain = {
+  ...mockItemTable[0],
+  description: "<p>Sample item description for detail preview.</p>",
+  itemOutbounds: [
+    {
+      outboundNote: {
+        outboundNoteId: "outbound-note-001",
+        outboundNoteTitle: "Phieu xuat kho #001",
+      },
+      exportQuantity: 50,
+      createdAt: "2026-04-15T08:00:00.000Z",
+    },
+    {
+      outboundNote: {
+        outboundNoteId: "outbound-note-002",
+        outboundNoteTitle: "Phieu xuat kho #002",
+      },
+      exportQuantity: 30,
+      createdAt: "2026-04-20T09:30:00.000Z",
+    },
+  ],
+  sampleItemOutbounds: [
+    {
+      outboundNote: {
+        outboundNoteId: "sample-outbound-note-001",
+        outboundNoteTitle: "Phieu xuat mau #001",
+      },
+      exportQuantity: 12,
+      createdAt: "2026-04-18T10:00:00.000Z",
+    },
+  ],
+  vendorSources: [
+    {
+      vendor: {
+        vendorId: "vendor-001",
+        vendorName: "Cong ty Vai ABC",
+        vendorType: "supplier",
+      },
+      price: 45000,
+      importedQuantity: 300,
+      deliveryDate: "2026-03-15T00:00:00.000Z",
+    },
+    {
+      vendor: {
+        vendorId: "vendor-002",
+        vendorName: "Nha may XYZ",
+        vendorType: "subcontractor",
+      },
+      price: 42000,
+      importedQuantity: 200,
+      deliveryDate: "2026-04-01T00:00:00.000Z",
+    },
+    {
+      vendor: {
+        vendorId: "vendor-003",
+        vendorName: "Cung cap DEF",
+        vendorType: "supplier",
+      },
+      price: 47500,
+      importedQuantity: 150,
+      deliveryDate: "2026-02-20T00:00:00.000Z",
+    },
+  ],
+  sampleVendorSources: [
+    {
+      vendor: {
+        vendorId: "sample-vendor-001",
+        vendorName: "Nha cung cap mau A",
+        vendorType: "supplier",
+      },
+      price: 46000,
+      importedQuantity: 80,
+      deliveryDate: "2026-03-22T00:00:00.000Z",
+    },
+  ],
+};
+
+export const mockItemExport: ItemExportDomain[] = mockItemTable.map((item) => ({
+  id: item.id,
+  image: item.image,
+  code: item.code,
+  name: item.name,
+  skuCode: item.skuCode,
+  quantity: item.quantity,
+  sampleQuantity: item.sampleQuantity,
+  warehouseId: item.warehouseId,
+  warehouseName: item.warehouseName,
+  itemCategory: ITEM_CATEGORY_UI[item.itemCategory],
+  itemStatus: ITEM_STATUS_UI[item.itemStatus],
+  lastUpdated: item.lastUpdated,
+}));

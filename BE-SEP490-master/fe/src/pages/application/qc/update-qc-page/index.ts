@@ -1,0 +1,1 @@
+export { UpdateQcPage } from "./UpdateQcPage";

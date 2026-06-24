@@ -1,0 +1,22 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-sub-list-gap);
+  min-width: 0;
+}
+
+.tableViewport {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.sectionTitle {
+  margin: 0;
+}
+
+.addButtonRow {
+  display: flex;
+  align-items: center;
+}

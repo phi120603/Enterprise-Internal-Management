@@ -1,0 +1,12 @@
+.sortableItem {
+  position: relative;
+  width: 100%;
+  transition:
+    box-shadow var(--transition-fast),
+    border var(--transition-fast);
+}
+
+.sortableItem:focus-within {
+  box-shadow: 0 0 0 2px var(--ui-focus-ring);
+  border-radius: var(--radius-sm);
+}

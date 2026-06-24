@@ -1,0 +1,1 @@
+export { CreateQcPage } from "./CreateQcPage";

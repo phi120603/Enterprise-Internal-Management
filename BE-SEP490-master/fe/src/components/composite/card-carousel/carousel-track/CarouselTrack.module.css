@@ -1,0 +1,9 @@
+.track {
+  display: flex;
+  will-change: transform;
+  width: max-content;
+}
+
+.transition {
+  transition: transform 0.3s ease;
+}

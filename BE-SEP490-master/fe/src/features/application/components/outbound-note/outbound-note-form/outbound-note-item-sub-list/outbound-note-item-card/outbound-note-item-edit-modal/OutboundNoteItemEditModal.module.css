@@ -1,0 +1,22 @@
+.form {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+  padding-top: var(--space-sm);
+}
+
+.confirmContent {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.confirmActions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--space-sm);
+}

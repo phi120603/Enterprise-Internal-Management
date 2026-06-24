@@ -1,0 +1,45 @@
+.row {
+  display: grid;
+  grid-column: span 2;
+  grid-template-columns: subgrid;
+  align-items: center;
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+}
+
+.row:hover {
+  background-color: var(--ui-filter-item-row-hover-bg);
+}
+
+.rowStacked {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-xs);
+}
+
+.label {
+  white-space: nowrap;
+}
+
+.labelStacked {
+  white-space: normal;
+}
+
+.control {
+  justify-self: stretch;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-width: 0;
+}
+
+.controlStacked {
+  justify-content: stretch;
+  align-items: stretch;
+  min-width: 0;
+}
+
+.controlStacked > * {
+  width: 100%;
+}

@@ -1,0 +1,45 @@
+export const execution = {
+  pages: {
+    list: "Quản lý lần thực hiện",
+    detail: "Chi tiết lần thực hiện",
+    create: "Tạo lần thực hiện mới",
+    update: "Cập nhật lần thực hiện",
+  },
+  headings: {
+    list: "Danh sách lần thực hiện",
+  },
+  labels: {
+    name: "Tên lần thực hiện",
+    createdTime: "Ngày tạo",
+    progress: "Tiến độ",
+    taskProgress: "Tiến độ tác vụ",
+    taskStartDate: "Ngày bắt đầu tác vụ",
+    taskDueDate: "Ngày kết thúc tác vụ",
+    startDate: "Ngày bắt đầu",
+    dueDate: "Ngày kết thúc",
+    note: "Ghi chú",
+    assignee: "Người phụ trách",
+  },
+  errors: {
+    invalidId: "ID lần thực hiện không hợp lệ",
+    notFound: "Không tìm thấy lần thực hiện",
+    emptyList: "Không tìm thấy lần thực hiện nào",
+    invalidName: "Tên lần thực hiện không hợp lệ.",
+    duplicateName: "Tên lần thực hiện đã tồn tại.",
+    invalidData: "Dữ liệu lần thực hiện không hợp lệ.",
+    notFoundDetail: "Không tìm thấy lần thực hiện cần hiển thị.",
+    modifiedByOther: "Lần thực hiện đã được chỉnh sửa bởi người khác.",
+    createFailed: "Không thể tạo lần thực hiện.",
+    updateFailed: "Không thể cập nhật lần thực hiện.",
+    loadListFailed: "Không thể tải danh sách lần thực hiện.",
+    loadDetailFailed: "Không thể tải chi tiết lần thực hiện.",
+    exportFailed: "Không thể xuất danh sách lần thực hiện.",
+    progressCannotDecrease: "Tiến độ không được giảm so với trước đó.",
+    taskCompletedNoExecution:
+      "Công việc đã hoàn thành và không thể cập nhật nữa.",
+    startBeforeTaskStart:
+      "Ngày bắt đầu thực hiện không được sớm hơn ngày bắt đầu công việc.",
+    invalidProgressRange: "Tiến độ phải nằm trong khoảng 0 đến 100%.",
+    invalidDateRange: "Ngày bắt đầu phải trước hoặc bằng ngày kết thúc.",
+  },
+} as const;

@@ -1,0 +1,8 @@
+.quantityInput {
+  width: 100%;
+  text-align: center;
+}
+
+:global(td) .quantityInput {
+  min-width: 0;
+}

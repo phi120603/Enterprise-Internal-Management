@@ -1,0 +1,96 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding: var(--space-xl) var(--space-2xl);
+  max-width: 800px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+@media (--below-md) {
+  .page {
+    padding: var(--space-lg) var(--space-lg);
+  }
+}
+
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.filterTabs {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.sortTrigger {
+  flex-shrink: 0;
+}
+
+@media (--below-xs) {
+  .toolbar {
+    flex-wrap: wrap;
+  }
+
+  .sortTrigger {
+    order: -1;
+    margin-left: auto;
+  }
+
+  .filterTabs {
+    width: 100%;
+    order: 0;
+  }
+}
+
+.tab {
+  color: var(--text-muted);
+}
+
+.tabActive {
+  color: var(--text-default);
+  background: var(--ui-surface-accent-subtle);
+  font-weight: var(--font-semibold);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.paginationRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+}
+
+.empty {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-2xl);
+  color: var(--text-muted);
+}
+
+@keyframes highlightFade {
+  0% {
+    box-shadow: 0 0 0 3px var(--ui-border-accent-subtle);
+  }
+  70% {
+    box-shadow: 0 0 0 3px var(--ui-border-accent-subtle);
+  }
+  100% {
+    box-shadow: none;
+  }
+}
+
+.highlight > * {
+  animation: highlightFade 2s ease forwards;
+  border-radius: var(--ui-card-radius);
+}

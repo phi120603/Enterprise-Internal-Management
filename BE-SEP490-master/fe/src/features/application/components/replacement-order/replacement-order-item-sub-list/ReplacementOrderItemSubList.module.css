@@ -1,0 +1,10 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--layout-sub-list-gap);
+}
+
+.sectionTitle {
+  margin: 0;
+}
+

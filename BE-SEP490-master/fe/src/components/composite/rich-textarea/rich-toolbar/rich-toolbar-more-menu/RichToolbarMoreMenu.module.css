@@ -1,0 +1,172 @@
+.moreMenu {
+  min-width: 220px;
+}
+
+/* ── Sub-trigger button ─────────────────────────────────── */
+
+.subTrigger {
+  width: 100%;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.subTriggerContent {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+
+.subArrow {
+  display: flex;
+  justify-content: center;
+  width: var(--layout-rich-toolbar-button-icon-size);
+  flex-shrink: 0;
+}
+
+.subArrow svg {
+  width: 100%;
+  height: 100%;
+  color: var(--ui-rich-toolbar-button-icon);
+}
+
+/* ── Sub-content wrapper ───────────────────────────────── */
+
+.subContent {
+  padding-bottom: var(--space-xs);
+}
+
+/* ── Option items ──────────────────────────────────────── */
+
+.subItem {
+  width: 100%;
+  justify-content: flex-start;
+  min-width: 0;
+  color: var(--ui-rich-toolbar-button-text);
+}
+
+.subItem:hover {
+  color: var(--ui-rich-toolbar-button-text);
+}
+
+.subItemActive {
+  background: var(--ui-rich-toolbar-button-active-bg);
+  color: var(--ui-rich-toolbar-button-active-text);
+}
+
+.subItemContent {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+/* ── Shared swatch ─────────────────────────────────────── */
+
+.swatch {
+  width: 0.875rem;
+  height: 0.875rem;
+  flex: 0 0 0.875rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--ui-border-strong);
+  box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.25);
+}
+
+.swatchColorDefault {
+  background: linear-gradient(
+    135deg,
+    var(--ui-text) 0%,
+    var(--ui-text) 42%,
+    var(--ui-surface) 42%,
+    var(--ui-surface) 58%,
+    var(--ui-border) 58%,
+    var(--ui-border) 100%
+  );
+}
+
+.swatchHighlightNone {
+  background: linear-gradient(
+    135deg,
+    var(--ui-text) 0%,
+    var(--ui-text) 42%,
+    var(--ui-surface) 42%,
+    var(--ui-surface) 58%,
+    var(--ui-border) 58%,
+    var(--ui-border) 100%
+  );
+}
+
+/* ── Footer with custom color picker ──────────────────── */
+
+.subFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-top: var(--space-xs);
+  padding: var(--space-sm) var(--space-md) var(--space-xs);
+  border-top: 1px solid var(--ui-rich-toolbar-border);
+}
+
+.customLabel {
+  color: var(--ui-text-muted);
+  line-height: 1;
+}
+
+.colorInput {
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 1px solid var(--ui-border-strong);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  cursor: pointer;
+}
+
+.colorInput:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+/* ── Heading items ─────────────────────────────────────── */
+
+.headingItem {
+  width: 100%;
+  justify-content: flex-start;
+  min-width: 0;
+  color: var(--ui-rich-toolbar-button-text);
+  padding: var(--space-lg) var(--space-md);
+}
+
+.headingItemActive {
+  background: var(--ui-rich-toolbar-button-active-bg);
+  color: var(--ui-rich-toolbar-button-active-text);
+}
+
+.headingItemContent {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+}
+
+.headingCheck {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1rem;
+  height: 1rem;
+  flex: 0 0 1rem;
+  color: var(--ui-rich-toolbar-button-active-text);
+  opacity: 0;
+}
+
+.headingItemActive .headingCheck {
+  opacity: 1;
+}
+
+.headingLabel {
+  flex: 1;
+  text-align: left;
+  margin: 0;
+}

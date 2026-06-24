@@ -1,0 +1,1 @@
+export { ItemOutboundTable } from "./ItemOutboundTable";

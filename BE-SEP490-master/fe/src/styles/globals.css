@@ -1,0 +1,74 @@
+/* Root */
+html {
+  font-size: 16px;
+  background-color: var(--ui-bg);
+}
+
+@media (--below-lg) {
+  html {
+    font-size: 14px;
+  }
+}
+
+@media (--below-md), (--below-h-sm) {
+  html {
+    font-size: 13px;
+  }
+}
+
+@media (--below-xs), (--below-h-xs) {
+  html {
+    font-size: 12px;
+  }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-regular);
+  line-height: 1.6;
+
+  color: var(--ui-text);
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a:hover {
+  color: var(--ui-primary-hover);
+}
+
+/* Media */
+img,
+video,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+
+svg {
+  display: block;
+}
+
+/* Form Elements (Base) */
+input,
+textarea,
+select,
+button {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Divider */
+hr {
+  border: none;
+  border-top: 1px solid var(--ui-border);
+  margin: var(--space-lg) 0;
+}
+
+/* Focus Accessibility */
+:focus-visible {
+  outline: 2px solid var(--ui-focus-ring);
+  outline-offset: 2px;
+}

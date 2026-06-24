@@ -1,0 +1,30 @@
+export const warehouse = {
+  pages: {
+    list: "Warehouse management",
+    detail: "Warehouse detail",
+    create: "Create new warehouse",
+    update: "Update warehouse",
+  },
+  labels: {
+    name: "Name",
+    description: "Description",
+    createdAt: "Created at",
+    warehouseType: "Warehouse type",
+  },
+  errors: {
+    invalidId: "Invalid warehouse ID",
+    notFound: "Warehouse not found",
+    emptyList: "No warehouses found",
+    invalidName: "Warehouse name is invalid.",
+    duplicateName: "Warehouse name already exists.",
+    invalidDescription: "Warehouse description is invalid.",
+    invalidData: "Warehouse data is invalid.",
+    notFoundDetail: "The requested warehouse could not be found.",
+    modifiedByOther: "The warehouse was modified by someone else.",
+    createFailed: "Failed to create the warehouse.",
+    updateFailed: "Failed to update the warehouse.",
+    loadListFailed: "Failed to load the warehouse list.",
+    loadDetailFailed: "Failed to load warehouse details.",
+    codeGenerateFailed: "Failed to generate a unique warehouse code.",
+  },
+} as const;

@@ -1,0 +1,1 @@
+export { OutboundNoteDetail } from "./OutboundNoteDetail";

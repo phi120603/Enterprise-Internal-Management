@@ -1,0 +1,51 @@
+.row {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas: "handle label select";
+  align-items: center;
+  gap: var(--space-lg);
+  padding: var(--space-sm);
+  border-radius: var(--radius-md);
+}
+
+.row:hover {
+  background-color: var(--ui-sort-item-row-hover-bg);
+}
+
+.rowStacked {
+  grid-template-columns: auto 1fr;
+  grid-template-areas:
+    "handle label"
+    ".      select";
+  row-gap: var(--space-xs);
+}
+
+.handle {
+  grid-area: handle;
+  justify-self: start;
+}
+
+.handleStacked {
+  align-self: start;
+  margin-top: 2px;
+}
+
+.label {
+  grid-area: label;
+  white-space: nowrap;
+}
+
+.labelStacked {
+  white-space: normal;
+}
+
+.select {
+  grid-area: select;
+  justify-self: end;
+  width: 130px;
+}
+
+.selectStacked {
+  justify-self: stretch;
+  width: 100%;
+}
